@@ -1,0 +1,705 @@
+md5hash,label,three_partition_label,fitzpatrick_scale,source,in_fitzpatrick17k_c,y,group,prob_s42,pred_s42,prob_s43,pred_s43,prob_s44,pred_s44
+1e5bfd1c3fe8617d6963470286e8e1ca,lentigo maligna,malignant,3,dermaamin,True,1,light,0.9331715,1,0.73378855,1,0.99898845,1
+ba0c83429976a2db8f25675f5ca82755,becker nevus,benign,3,dermaamin,True,0,light,0.1830872,1,0.106161304,0,0.06427808,0
+0a8c508e4a72587b6907f48157aade40,kaposi sarcoma,malignant,3,atlas_dermatologico,True,1,light,0.84417355,1,0.8552838,1,0.99733907,1
+82df2ce5fa68bd6f037f185e37003e31,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.98296666,1,0.9971071,1,0.9786729,1
+f31a5c7d32b7b4479739bff76a23e8e4,melanoma,malignant,2,atlas_dermatologico,True,1,light,0.000441506,0,7.961741e-05,0,0.0007486466,0
+4be198213a295a1a9c43a85b67bfba40,pilar cyst,benign,1,dermaamin,True,0,light,0.015302208,0,0.11689882,0,0.0668152,0
+a3308a1ba83738f6914b390a23c12256,lentigo maligna,malignant,1,dermaamin,True,1,light,0.9804725,1,0.91136557,1,0.91840124,1
+2017a2789790c2ae724917624752ae5e,pyogenic granuloma,benign,2,dermaamin,True,0,light,0.0070717433,0,0.0050859232,0,0.00011530429,0
+d07c72725b477a834d439eef3450d830,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.7140652,1,0.9847941,1,0.9765901,1
+d28d3c4548f7d21b34cd5908b110984f,telangiectases,benign,2,dermaamin,True,0,light,0.26999235,1,0.110744536,0,0.197304,0
+62f8df393e05fd7e1588d70891238f53,milia,benign,3,dermaamin,True,0,light,0.075504236,0,0.040300075,0,0.15835266,0
+af3c985f980b54b34337d08ee8b50d0d,actinic keratosis,malignant,3,dermaamin,True,1,light,0.004187812,0,0.002730358,0,0.0019359309,0
+53db27b77dbd8f55b5f3cdcf3bfc19d3,pyogenic granuloma,benign,2,dermaamin,True,0,light,0.22040053,1,0.05132524,0,0.65160525,1
+3361f78e86e2c0dcd0868286fb042384,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.99613535,1,0.9776249,1,0.97613895,1
+97ffa3d56134d487c288543ad391d69c,epidermal nevus,benign,2,atlas_dermatologico,True,0,light,0.010844519,0,0.0071149142,0,0.7792006,1
+12d3b726b887e9bc6a97bc2ca72fb0ac,mycosis fungoides,malignant,2,dermaamin,True,1,light,0.9905751,1,0.9460857,1,0.9625095,1
+60ae7de7f5e865370e8c79eb36b322ea,fordyce spots,benign,2,dermaamin,True,0,light,0.07264128,0,0.021536134,0,0.15053092,0
+211872fe4a7d35f67b9293acc6485271,porokeratosis of mibelli,benign,3,dermaamin,True,0,light,0.012790303,0,0.0638344,0,0.076781936,0
+de819f70d8baacc5fa74002eea84d1ce,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.88586533,1,0.91047525,1,0.969878,1
+c07f64b08dee14fc1eced8dd1ba9434b,nevus sebaceous of jadassohn,benign,1,dermaamin,True,0,light,8.949429e-05,0,1.64891e-05,0,0.00017731331,0
+a1e449b44f6ebc2eb9087f3aa6ba8136,pilar cyst,benign,2,dermaamin,True,0,light,0.011223798,0,0.00018540882,0,0.0034082753,0
+1520641157c9e8e9f18bb1c80196befa,granuloma pyogenic,benign,3,dermaamin,True,0,light,0.96674335,1,0.7064043,1,0.6622545,1
+7e8db7136d2d9467ec3becd7f3c38e5c,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.6068168,1,0.9859343,1,0.79333764,1
+31f7d876b0149ec7917827c8b75ebd70,epidermal nevus,benign,2,dermaamin,True,0,light,0.005627487,0,0.0012248532,0,0.02678172,0
+55149479b90e4f74cdb4e84b18b2e2fb,milia,benign,2,dermaamin,True,0,light,0.015152664,0,0.031060504,0,0.07931594,0
+e63edc9c8c41cc738fad4a6cf90dc9b2,actinic keratosis,malignant,1,dermaamin,True,1,light,0.49749905,1,0.14652726,0,0.86986226,1
+9a309ec1b5a7623e1064399137b0edee,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.004116455,0,0.143121,0,0.092634745,0
+a7eb5a64037cd181a6f68af0b7b1ed02,squamous cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.87833375,1,0.5653681,1,0.3733197,0
+e690807cb17f9bd6975e11ac27472401,mucous cyst,benign,1,dermaamin,True,0,light,0.77137136,1,0.75819665,1,0.6225728,1
+2dfbfb0d7468ff9aa4d7c70bcf4a84c7,porokeratosis actinic,benign,1,atlas_dermatologico,True,0,light,0.0007279779,0,1.2512931e-05,0,0.009785078,0
+edf35e6b539a3e45719abf48ea368744,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.9889681,1,0.99885833,1,0.9998987,1
+e83a91547ae74f206135f5b5fff97b0e,squamous cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.78904176,1,0.5101182,1,0.94033307,1
+60cd73910a4e09b03329c4fd9bbec1fc,nevus sebaceous of jadassohn,benign,3,dermaamin,True,0,light,0.01861149,0,0.8445474,1,0.35288695,0
+65d7f6ef4187b24c02db53515fe5f211,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.96954554,1,0.88594186,1,0.9973345,1
+bb5e793db84e75f11674602f92e94691,fordyce spots,benign,2,dermaamin,True,0,light,0.109269954,0,0.010411675,0,0.17891453,0
+62730dff94663cd3ecfd226478e7bc72,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.8639154,1,0.8776862,1,0.83746874,1
+4adb2fa80fc1b77fdf523e07c395084f,actinic keratosis,malignant,2,dermaamin,True,1,light,0.94964117,1,0.96626675,1,0.99727565,1
+5802610b87c8098cf71de102f2e9652d,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.0027793215,0,0.13486427,0,0.2834125,0
+20ae00ff7ebdbc67170b2dc89b68320c,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.9980825,1,0.99468094,1,0.99751127,1
+33d93df0460a9fb973114c7ed9bf4de8,epidermal nevus,benign,1,dermaamin,True,0,light,0.002651141,0,0.005440467,0,0.008515618,0
+2a5ade59d80877fcfc12811abe61556e,mycosis fungoides,malignant,2,atlas_dermatologico,True,1,light,0.98854125,1,0.7221716,1,0.97623116,1
+66cae1c2ad834b6d00dd3b9957ec9e1d,lentigo maligna,malignant,2,dermaamin,True,1,light,0.9420073,1,0.9980934,1,0.9943738,1
+bf099025b4eb00a75d473a3b366952f5,halo nevus,benign,3,dermaamin,True,0,light,0.004327475,0,0.0007821345,0,0.0056727664,0
+39db1b5308e58e1e486703dcb53b33ee,superficial spreading melanoma ssm,malignant,3,dermaamin,True,1,light,0.9918927,1,0.99391645,1,0.97602636,1
+174f6d759798e3fec307a2b7b513f139,mycosis fungoides,malignant,2,dermaamin,True,1,light,0.43048877,1,0.4530852,0,0.028015718,0
+0c21730ed61cd15dc2ad83e5456c77ba,actinic keratosis,malignant,1,dermaamin,True,1,light,0.9302571,1,0.98464876,1,0.99711597,1
+dcd51ecbfcb195cdf1712380ba5a5cef,pilomatricoma,benign,1,dermaamin,True,0,light,0.9777125,1,0.9884793,1,0.98144066,1
+f3fd93d48f9b56eb3f739b76bfa34963,pilar cyst,benign,2,atlas_dermatologico,True,0,light,0.65838176,1,0.6278204,1,0.42661572,0
+17beac6823fd7ec2303d5b030a536fca,kaposi sarcoma,malignant,2,atlas_dermatologico,True,1,light,0.60819364,1,0.37041703,0,0.8489319,1
+6ddff0707d6bfe84b1b4be7a7c41bf5e,superficial spreading melanoma ssm,malignant,3,dermaamin,True,1,light,0.7156327,1,0.8111077,1,0.9451596,1
+8f00177862cb143ca7effe4d6f57a104,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.67528296,1,0.8134999,1,0.8515069,1
+40b9006b90679ab5560ebe3ce1a589a1,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.7571027,1,0.8163772,1,0.8932533,1
+25a1a344b4f70052120501edb762a0d5,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.98867166,1,0.9725028,1,0.9368781,1
+51c066c6dcf0d10fc8bc867b77fb2d16,basal cell carcinoma morpheiform,malignant,3,dermaamin,True,1,light,0.94656014,1,0.9988224,1,0.9936674,1
+4e49ff569923f54e072b4617e0adc4a8,mucous cyst,benign,2,dermaamin,True,0,light,0.00016750893,0,0.037067972,0,0.09177953,0
+37776f44e7f4949826d0fd29525620d4,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.48372155,1,0.6190891,1,0.91370714,1
+6f5982607821a7d3ed421e37447be61d,congenital nevus,benign,1,dermaamin,True,0,light,0.01071442,0,0.011114395,0,0.03243179,0
+bf2efda0fe0a44569f6bd99acc58716a,nevocytic nevus,benign,1,dermaamin,True,0,light,0.8694378,1,0.20489353,0,0.341034,0
+ba46220798657477a46982340b11c9ed,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.9343815,1,0.6990699,1,0.7452811,1
+81614ef48a63119af1349a28cc86a2af,melanoma,malignant,2,dermaamin,True,1,light,0.99512464,1,0.9283333,1,0.98900616,1
+02dfbc0e14a4655ca9190705fe1b7d56,pyogenic granuloma,benign,3,dermaamin,True,0,light,0.9235155,1,0.80916667,1,0.9657528,1
+66ed0fd38927716560993d5a76cb9589,pilar cyst,benign,1,dermaamin,True,0,light,0.051166266,0,0.53133905,1,0.5938444,1
+dbb854f5cf3cc3ebf4912e860da2efc7,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.999676,1,0.99767333,1,0.9996488,1
+d44a546f078bbcafcdeee1b467e35c6c,mucous cyst,benign,3,dermaamin,True,0,light,0.025229322,0,0.0050376286,0,0.060967352,0
+e52b7a2a09b2c6958619bb9e4357abae,telangiectases,benign,2,dermaamin,True,0,light,0.078720294,0,0.032634422,0,0.025580168,0
+3b4333ce8e3c7622b7282784b99b8bd7,pyogenic granuloma,benign,1,dermaamin,True,0,light,0.0002477298,0,0.0044082296,0,0.019730873,0
+46b14e5f085c29e2754a035eb1612089,actinic keratosis,malignant,2,dermaamin,True,1,light,0.98553884,1,0.9716266,1,0.9928526,1
+e72441b255003bc02d629502ab1a15b6,actinic keratosis,malignant,2,dermaamin,True,1,light,0.61783874,1,0.54381806,1,0.96465975,1
+1225748569e2495256edb1f615dab952,superficial spreading melanoma ssm,malignant,3,dermaamin,True,1,light,0.71054,1,0.5434192,1,0.95578504,1
+cba6bd5b134c25e21d636d87b711f662,superficial spreading melanoma ssm,malignant,2,dermaamin,True,1,light,0.80768466,1,0.9241236,1,0.95885193,1
+3dbb2065b4c389ae2036131724d4ed7e,kaposi sarcoma,malignant,3,dermaamin,True,1,light,0.06002552,0,0.12032175,0,0.6347545,1
+da2e70d63971c00cab3691cd38065252,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.9733952,1,0.98638004,1,0.9923813,1
+571a7ca172102713144a90ebef56f79a,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.99758387,1,0.9909717,1,0.9997396,1
+6c76dd4272bca93a132fbcbd7500877a,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.77496237,1,0.9060226,1,0.995622,1
+acc320bf2c87c4239617cb186785c4dd,porokeratosis actinic,benign,3,atlas_dermatologico,True,0,light,0.0014281791,0,0.001950381,0,0.0036258448,0
+016abe4884715af85cd3f309f93b9641,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.9916031,1,0.99816495,1,0.9997731,1
+45bf5b097b5bd1001b8e9eb2cda52c74,telangiectases,benign,2,dermaamin,True,0,light,0.849776,1,0.6181886,1,0.99066645,1
+a5a355561aa62dd374d3bd2e52926d66,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.98548675,1,0.9747215,1,0.97506195,1
+7e6c56b7130f902c4a7ee3a5ac8860e4,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.94032425,1,0.96015376,1,0.99730325,1
+f6109f70b663e04b94a08065e4d91340,lymphangioma,benign,2,dermaamin,True,0,light,0.039066013,0,0.10106376,0,0.35026646,0
+91c939e51667835970e7778ec18813ef,milia,benign,3,dermaamin,True,0,light,0.023130117,0,0.010917898,0,0.0007664103,0
+d9ff106f9e37023b892152ad1c2b0f21,kaposi sarcoma,malignant,2,dermaamin,True,1,light,0.96023476,1,0.99875784,1,0.9973321,1
+658e06cda94514a21bb7610f49f525cb,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.9876167,1,0.96255034,1,0.9974884,1
+d7c15764c5a698f47809c97f8836d442,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.5740674,1,0.9490655,1,0.64831096,1
+055936793773f78dbdb287808a4a146c,lymphangioma,benign,1,dermaamin,True,0,light,0.86377686,1,0.8427285,1,0.7757626,1
+a475142db21f3b90e967349bd169c2c7,pilomatricoma,benign,1,dermaamin,True,0,light,0.00030873576,0,0.00016301082,0,0.00019073587,0
+437159c605260bdd079af230566af291,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.95138943,1,0.99197125,1,0.9966627,1
+8a187db5d6efc0fd1f66674a0bfde9d9,squamous cell carcinoma,malignant,3,dermaamin,True,1,light,0.07465958,0,0.8506513,1,0.15345943,0
+de1ea15218edff0e29e0a0c4b18acef3,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.90869224,1,0.7901238,1,0.26438048,0
+6d1ee7768124fde2d8543d38b23c25de,malignant melanoma,malignant,1,dermaamin,True,1,light,0.073281065,0,0.24100918,0,0.12249568,0
+9ce3c69f96b4a44009e8f953aa221cf6,milia,benign,1,dermaamin,True,0,light,0.01752625,0,0.0041879015,0,0.030090954,0
+3d1d0860a78de13c3b5237bd3404eb15,prurigo nodularis,benign,2,dermaamin,True,0,light,0.5669999,1,0.38932487,0,0.17468211,0
+d0647549f040c62505aafb84f8329bcd,milia,benign,2,dermaamin,True,0,light,0.005472731,0,0.01940254,0,0.031852413,0
+4429b712b5f7463459067286a73d1231,melanoma,malignant,3,dermaamin,True,1,light,0.4041454,1,0.48679504,1,0.86254066,1
+b01178886b609223ef2983af6948e730,prurigo nodularis,benign,3,dermaamin,True,0,light,0.012167087,0,0.0019360302,0,0.05220398,0
+69f564b9263b5844f1376d1e41890093,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.6627456,1,0.98609793,1,0.9901451,1
+859efabb195acb93f431208a60f4cbd7,pilar cyst,benign,2,dermaamin,True,0,light,0.01009986,0,0.008565544,0,0.025649631,0
+f1aba86c1e48a3b1a4bc5e599f7024bf,malignant melanoma,malignant,3,dermaamin,True,1,light,0.9758839,1,0.8684575,1,0.87415373,1
+57885e3f5a3c043c3621a06bca196282,seborrheic keratosis,benign,2,dermaamin,True,0,light,0.021059021,0,0.0013059692,0,0.6660482,1
+435d8734636c7731bef97451f19ae8e3,squamous cell carcinoma,malignant,3,dermaamin,True,1,light,0.98369354,1,0.65329856,1,0.99088216,1
+6d589d145a183c5642047b1529b5e959,granuloma pyogenic,benign,2,atlas_dermatologico,True,0,light,0.94400364,1,0.94269085,1,0.9447204,1
+ca6cb7c14cdaf2db71603dc7e3a7376d,pilar cyst,benign,2,dermaamin,True,0,light,0.010066139,0,0.037209537,0,0.41062495,0
+c1ea1a8f9448f4007dab8c04e3b9b30d,lymphangioma,benign,2,dermaamin,True,0,light,0.99445033,1,0.9509481,1,0.9870652,1
+ce356adb2c23ca1046541ca9011ab701,actinic keratosis,malignant,1,dermaamin,True,1,light,0.9184473,1,0.8399635,1,0.52396095,0
+275c30d6007c0e989da6e99f899ac20b,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.97142595,1,0.98531646,1,0.7511451,1
+375d442424a9d97c9eb00d4717602897,dermatofibroma,benign,2,dermaamin,True,0,light,0.15979081,0,0.21776249,0,0.74587566,1
+1d1ee437001fa401e4a5916c93f7e2ae,kaposi sarcoma,malignant,1,atlas_dermatologico,True,1,light,0.8393702,1,0.9834343,1,0.99927944,1
+cd97c4945d1b6e8604c300412a32218a,fordyce spots,benign,2,dermaamin,True,0,light,0.85107976,1,0.69959223,1,0.45290178,0
+d6786927b91d6676c532d902bb219796,seborrheic keratosis,benign,1,dermaamin,True,0,light,0.97574514,1,0.7402805,1,0.9809554,1
+3ecd654669814c956f4dfc5a96c2c710,syringoma,benign,2,atlas_dermatologico,True,0,light,1.3156923e-06,0,1.7256716e-07,0,6.7873734e-05,0
+48d1f8fcbd697d3cb9a89b470b76e4ab,pilar cyst,benign,2,dermaamin,True,0,light,0.93594384,1,0.76099986,1,0.8971626,1
+022713978927e0e94227c248cb1592c7,mycosis fungoides,malignant,1,dermaamin,True,1,light,0.13737585,0,0.6214858,1,0.769004,1
+a1a91e5816abf987e5fdcfba5b50cb94,squamous cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.9104544,1,0.99543154,1,0.93836135,1
+96e320998184af49bfc791c8f1b0e174,melanoma,malignant,3,atlas_dermatologico,True,1,light,0.99734133,1,0.5475139,1,0.99785835,1
+05861d0fd5cd730b053a0f8c5a6e99ec,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.88150316,1,0.2985011,0,0.9156028,1
+43a5a3a84961dffd74413ae75d06532c,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.7918251,1,0.251027,0,0.86718786,1
+86cb01dc3d10fc2b634d4cd0c0245b8f,pilar cyst,benign,3,atlas_dermatologico,True,0,light,0.0028478547,0,0.0004421917,0,0.0046495455,0
+6b8443f997a29f08833996007cf7b10d,basal cell carcinoma,malignant,1,dermaamin,True,1,light,0.42001036,1,0.7203395,1,0.7459719,1
+afa20ef60268a59dc941d8de20af6abd,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.3595828,1,0.008308872,0,0.46400434,0
+a294d1982b705b8d2b2c1e8c1f524eb0,syringoma,benign,1,dermaamin,True,0,light,0.4558601,1,0.1452761,0,0.5716689,0
+4aba04560b6a2bf126c128be1fc4a417,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.77392906,1,0.94991034,1,0.64510405,1
+4eac90794695a5cbf4d632bce355825f,mycosis fungoides,malignant,2,dermaamin,True,1,light,0.9712758,1,0.9804073,1,0.77863604,1
+44db8ec026393a9fe950d286824bea30,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.5261058,1,0.9011013,1,0.6991242,1
+ee0cca6b53ab15d28e448031f01d4d0f,halo nevus,benign,3,dermaamin,True,0,light,0.003537007,0,0.013047278,0,0.03996601,0
+33b93a3dabdd6249159f5f3b1661f218,malignant melanoma,malignant,1,dermaamin,True,1,light,0.9037725,1,0.8388514,1,0.9177432,1
+612f87b255a58ac9e4838ecefb21c522,lentigo maligna,malignant,3,dermaamin,True,1,light,0.7878006,1,0.6961512,1,0.9519768,1
+14bba0169bbbdf4da346446a745e8f12,disseminated actinic porokeratosis,benign,1,dermaamin,True,0,light,0.1290221,0,0.03873348,0,0.2989475,0
+73f6bb99f5a3280e79f43434310626f3,pilar cyst,benign,3,atlas_dermatologico,True,0,light,0.006110331,0,0.00079226017,0,0.001176032,0
+deb34f3851453cae8bcfee01d736507d,granuloma pyogenic,benign,1,dermaamin,True,0,light,0.95743644,1,0.46323296,0,0.7768511,1
+cf2a6a8eb3f7bba8061b0f4a68ecd23c,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.9911039,1,0.9835164,1,0.9994615,1
+6fb6afb84ad3fadb641d9d5673156e93,squamous cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.9038679,1,0.9618565,1,0.98620737,1
+758fa949e6381f4805608e85adedb165,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.89972234,1,0.771973,1,0.8691027,1
+8d90c2944cdf23c18f305093c7a7fa32,telangiectases,benign,2,dermaamin,True,0,light,0.122762986,0,0.007782528,0,0.03652598,0
+54023705b87b95747f0731684ffb37b4,lentigo maligna,malignant,2,dermaamin,True,1,light,0.9951828,1,0.88746953,1,0.9832703,1
+739c636d03d3257e003edc941272d68f,actinic keratosis,malignant,3,dermaamin,True,1,light,0.6402191,1,0.9613753,1,0.6622188,1
+a6d66f5b22fe69c436d3e34efad7f2bc,lymphangioma,benign,2,dermaamin,True,0,light,0.8671786,1,0.7668689,1,0.88831586,1
+3bb40e7310c4c6dc1d1e59eb52551afd,actinic keratosis,malignant,2,dermaamin,True,1,light,0.6696248,1,0.95117056,1,0.52815014,0
+5b8c122580d078254c8d68273bdb0998,actinic keratosis,malignant,2,dermaamin,True,1,light,0.73557234,1,0.8780407,1,0.9970897,1
+053d3ca0ef98044bfeeb88daa63ec3c7,naevus comedonicus,benign,3,dermaamin,True,0,light,0.003318972,0,0.00088129035,0,0.021896739,0
+a51617e00dfdf9febbdef2b0741ee82d,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.9436945,1,0.8918312,1,0.7623469,1
+25953eccb17d10bc30915ce2a4a72afd,pyogenic granuloma,benign,1,dermaamin,True,0,light,0.12262099,0,0.017411971,0,0.057395145,0
+dd1d61f452b3cef90fff6d200ad675a5,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.9764263,1,0.79831624,1,0.83336204,1
+06c312978164d6cc204751b5d7bea2f8,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.47567713,1,0.62594134,1,0.99574596,1
+b238c2c95a5d43395191097a5b46d1de,disseminated actinic porokeratosis,benign,1,dermaamin,True,0,light,0.06428681,0,0.18594918,0,0.89502096,1
+8c39f641d7cc2d5df257143a854b28ad,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.40190178,1,0.8751147,1,0.24880621,0
+a5bc410e82a012af2db4ef88f2e7ed9e,fordyce spots,benign,1,dermaamin,True,0,light,0.24801171,1,0.09955815,0,0.0850842,0
+61202d0e548be68aed3e4816b432cc66,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.9954503,1,0.9886592,1,0.93279433,1
+634f0aff345685a590ca9d08c8b266ba,mycosis fungoides,malignant,3,atlas_dermatologico,True,1,light,0.7954434,1,0.11419554,0,0.38463277,0
+a589f826c885576e848a2a4d66235f1f,actinic keratosis,malignant,3,dermaamin,True,1,light,0.033984143,0,0.8640924,1,0.6605908,1
+25f0ba43f506d7f3912b8ca4d396cb4c,mycosis fungoides,malignant,2,dermaamin,True,1,light,0.21753252,1,0.20532912,0,0.84505665,1
+81affd3006c11138c4f983d662f60140,telangiectases,benign,2,dermaamin,True,0,light,0.0389077,0,0.048551105,0,0.010310402,0
+b531ecf2c1f6f8436ac8685b5216ee70,naevus comedonicus,benign,2,dermaamin,True,0,light,0.024304632,0,0.15857668,0,0.1055933,0
+f5b3d653b90167017440d0fed9ec6859,dermatofibroma,benign,3,dermaamin,True,0,light,0.0405139,0,0.01830937,0,0.6931554,1
+7d4d2472191c9f0995572c9e64c02e3f,mycosis fungoides,malignant,2,dermaamin,True,1,light,0.99931574,1,0.98986524,1,0.9999497,1
+72cbe38c60606f22142a99815a5a7bc6,pilar cyst,benign,1,dermaamin,True,0,light,0.35931632,1,0.3862741,0,0.331837,0
+ecd9690ec6e29b46c322a7a962aff002,port wine stain,benign,1,dermaamin,True,0,light,0.01590969,0,0.019512214,0,0.007909331,0
+48587a48c8d3a3e1d8e47d9e1bf299c3,epidermal nevus,benign,2,dermaamin,True,0,light,0.0016358077,0,0.002092226,0,0.0047875745,0
+d6b5dd9e59b4278130002e8ce6139919,nevocytic nevus,benign,1,dermaamin,True,0,light,0.1503123,0,0.43421662,0,0.482558,0
+c0d87b8dc5b8419b85c8fa07517007fd,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.81483877,1,0.25941557,0,0.9233316,1
+0e5f2b371f082ab91db473d9913d326a,lentigo maligna,malignant,3,dermaamin,True,1,light,0.7064077,1,0.86933064,1,0.99296933,1
+d4745bc61322c928977409d3be613566,dermatofibroma,benign,3,dermaamin,True,0,light,0.68049943,1,0.27777532,0,0.72288173,1
+5d593c0b80c11c11b49d48af12490a10,dermatofibroma,benign,2,dermaamin,True,0,light,0.013739724,0,0.0009299846,0,0.0077072894,0
+bcb7326b02e64d66b66f7f8b503c4250,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.91687757,1,0.37770894,0,0.9449422,1
+982fec2e9bea78824d6ad7cc77537faf,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.9973465,1,0.984083,1,0.99081707,1
+bff7a8e61d2065276ad907226036574f,prurigo nodularis,benign,2,dermaamin,True,0,light,0.020969987,0,0.024953587,0,0.014780964,0
+c944e1cd9974adf18268e705718bf2f5,telangiectases,benign,2,dermaamin,True,0,light,0.92777246,1,0.9429599,1,0.8854138,1
+ee9728f1e771a1922abe13af66282b41,basal cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.922848,1,0.99113315,1,0.9982205,1
+13e11954a6ece398b2efe0e1da5b1aa5,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.9486625,1,0.98518676,1,0.9960098,1
+021b92696d34d7cac5a20029e4b58584,milia,benign,1,dermaamin,True,0,light,0.09022227,0,0.14155483,0,0.36300674,0
+efa95d6b48cc71f53d5346ff3dc2968f,epidermal nevus,benign,1,dermaamin,True,0,light,0.15480821,0,0.028167976,0,0.7840618,1
+94b4c6c2958569910fc618f7f2645d12,fordyce spots,benign,2,dermaamin,True,0,light,0.23482719,1,0.27975902,0,0.9668432,1
+125369d0260cf8e84641341e80678436,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.62504303,1,0.012555374,0,0.3626688,0
+1481bcfce4a0d75ccb6bfbd78fe242aa,nevus sebaceous of jadassohn,benign,1,dermaamin,True,0,light,0.9744839,1,0.73910147,1,0.9975508,1
+a0e26d07cae16cf575350367af56ae8b,lymphangioma,benign,1,dermaamin,True,0,light,0.90819645,1,0.78157055,1,0.93695074,1
+62caa23f36486018c30a3e3e0b946b48,becker nevus,benign,1,dermaamin,True,0,light,0.59403056,1,0.1827916,0,0.87374026,1
+4e1b23118a5f89ee36b4e4b2d1d8718a,fordyce spots,benign,2,dermaamin,True,0,light,0.38008782,1,0.860638,1,0.79437065,1
+c8e35e39c4662af6d64bb1d937ab048b,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.15811734,0,0.013052014,0,0.059589326,0
+f44f3454329e674663e68da31c24e674,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.9260425,1,0.26115847,0,0.92787194,1
+25baea3546ebb667c4a391636846d377,nevocytic nevus,benign,2,dermaamin,True,0,light,0.0046124985,0,0.0017309298,0,0.00084251346,0
+0f5dc1d7b8e73e0b2df7bd1da6039dd0,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.99616194,1,0.9901815,1,0.9682415,1
+76c6ff58a8babae647dcc37ea074939d,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.9851516,1,0.8021727,1,0.7829389,1
+7ba51368a962a6acafec7b39779cb4a9,disseminated actinic porokeratosis,benign,2,dermaamin,True,0,light,0.26552,1,0.15949799,0,0.69929206,1
+7ebc5fc43f36567a10e94064a3e757c2,nevus sebaceous of jadassohn,benign,1,dermaamin,True,0,light,0.00061019935,0,0.001197684,0,0.0023126605,0
+b0b1a536f39abb373d3138d49e809fd9,epidermal nevus,benign,2,dermaamin,True,0,light,0.00017190824,0,0.0007883921,0,0.0074760895,0
+6c7e94f856c9d3cd52e643975d82d41d,pilar cyst,benign,2,dermaamin,True,0,light,0.089274645,0,0.26588956,0,0.02363409,0
+3aff0fbb6bbf8f4367ece2f6d5980f3d,naevus comedonicus,benign,2,dermaamin,True,0,light,0.0020610825,0,0.007537501,0,0.1939764,0
+130b209f100bcbbd8b444f22ea3cbb24,malignant melanoma,malignant,1,dermaamin,True,1,light,0.079970695,0,0.52683634,1,0.63153464,1
+a7a5cd82ebb1724ae67c7b592419387c,pyogenic granuloma,benign,2,dermaamin,True,0,light,0.6978383,1,0.58944136,1,0.6217099,1
+a60800f82f6a2588e2cf624ad64f2db1,melanoma,malignant,3,dermaamin,True,1,light,0.9690842,1,0.9554586,1,0.9967709,1
+ff7fc623af53e40e882be0c85c8b6877,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.99252677,1,0.9581214,1,0.9940759,1
+93d60c6f20e1b5b4e08eaaf077a093c5,mucous cyst,benign,1,dermaamin,True,0,light,0.043822385,0,0.20006955,0,0.49230245,0
+9137ea65d2bd229138bca74744d7a5e8,syringoma,benign,1,dermaamin,True,0,light,0.0105670085,0,0.04829633,0,0.072678894,0
+58752b78ff77e26b3e0add57ff6811c6,dermatofibroma,benign,1,dermaamin,True,0,light,0.3190162,1,0.5364796,1,0.8581381,1
+fa16733be6f59f72acb41027742cb796,porokeratosis actinic,benign,3,atlas_dermatologico,True,0,light,0.60435516,1,0.37856293,0,0.45135054,0
+5876dff01e567b140782cb4d6ddc30dc,seborrheic keratosis,benign,2,dermaamin,True,0,light,0.9872048,1,0.9890619,1,0.9987948,1
+701ef9d6cfb1c845baa969eb5d49e58e,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.8579196,1,0.81053114,1,0.9430916,1
+7c966614667a9055f244ea4b32b74a15,dermatofibroma,benign,3,dermaamin,True,0,light,0.21469875,1,0.2211485,0,0.75808644,1
+fb7c18fe1b5696c01c4e7f1874bc80b6,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.96732396,1,0.98900956,1,0.9988219,1
+21988edf56792632bf60230be54b4ecb,superficial spreading melanoma ssm,malignant,3,dermaamin,True,1,light,0.9879831,1,0.9652667,1,0.99353564,1
+039524bc942c488bb1571ab0eb85a50b,mycosis fungoides,malignant,1,dermaamin,True,1,light,0.6729428,1,0.48551738,1,0.57805604,1
+3f226185baafb9808f99b79de8b7dd2a,congenital nevus,benign,1,dermaamin,True,0,light,0.0467935,0,0.02249287,0,0.117119625,0
+1042a7f8cbc0d4b9e5a0e151d702ddc1,naevus comedonicus,benign,3,atlas_dermatologico,True,0,light,0.02233278,0,0.0046802964,0,0.18980573,0
+b91bf35f16602faab8dc334563de5b33,milia,benign,1,dermaamin,True,0,light,0.5429456,1,0.7272834,1,0.78582674,1
+6ed995cc282c8d8ca9f2bdbcde554468,epidermal nevus,benign,2,dermaamin,True,0,light,0.17610538,0,0.33490655,0,0.3317793,0
+d611911777942df51c973badfb02c4a4,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.66073936,1,0.9542277,1,0.843643,1
+b0a513787e3c28076c3c197342be5ffa,lentigo maligna,malignant,3,dermaamin,True,1,light,0.5812723,1,0.8402689,1,0.9247766,1
+6e5b6dd420449782f1ab8046701408f7,halo nevus,benign,1,dermaamin,True,0,light,7.6320663e-07,0,8.7935965e-05,0,0.00031657933,0
+3791b30f96733f69b473c8d2fcf3998b,malignant melanoma,malignant,2,dermaamin,True,1,light,0.9604188,1,0.9793794,1,0.99036574,1
+1744c98e4b3f26697d2959e4704d6eac,porokeratosis of mibelli,benign,3,dermaamin,True,0,light,0.92131805,1,0.39694852,0,0.64983046,1
+51bc7488cd95be42b9951336c3fd4f4a,pilar cyst,benign,2,dermaamin,True,0,light,0.00032356972,0,0.00096942077,0,0.04540083,0
+1159baff8f88203abab99fba69865c24,disseminated actinic porokeratosis,benign,3,dermaamin,True,0,light,0.24555297,1,0.042206887,0,0.5244659,0
+ca3594b337dec22d778bf75290adf9ac,mucous cyst,benign,2,dermaamin,True,0,light,0.016997017,0,0.12964423,0,0.5516181,0
+4c13c43d94b40d67d67326ecbd46fd2c,prurigo nodularis,benign,3,dermaamin,True,0,light,0.2548091,1,0.16880926,0,0.43949556,0
+576faa7eb74b377212e11c85847c41fb,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.9867247,1,0.82477856,1,0.99547774,1
+aba6cb46c28e7519fc74d6361c004783,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.5978154,1,0.8589781,1,0.9070147,1
+4f2a79bb86c6def913141b31db152e04,port wine stain,benign,2,dermaamin,True,0,light,0.21539903,1,0.004516423,0,0.023026561,0
+58e7594f5727cdfc362cf5b071520a1f,dermatofibroma,benign,1,dermaamin,True,0,light,0.00030134522,0,0.00018906964,0,0.13520852,0
+4d62c85e7418437269b3c22b467841bb,actinic keratosis,malignant,2,dermaamin,True,1,light,0.4437837,1,0.05546417,0,0.36563566,0
+cbe2462ea2735fda74acfb882295cad9,basal cell carcinoma,malignant,1,dermaamin,True,1,light,0.98284054,1,0.8417371,1,0.89340436,1
+1092a8b1d5054fc49428a554d1126042,malignant melanoma,malignant,2,dermaamin,True,1,light,0.0011885965,0,0.00013149818,0,0.0030246812,0
+5bce196c1c7f7c7e887db6c5d8fbcde1,milia,benign,3,dermaamin,True,0,light,0.017575689,0,0.00013216505,0,0.015056714,0
+1e7a332c75655b759c774efeac3d9dcc,melanoma,malignant,1,dermaamin,True,1,light,0.32693493,1,0.2295035,0,0.47958493,0
+2c55416b24b17cbfc05fc156f8c97ae4,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.9944061,1,0.98929125,1,0.99937624,1
+f8e06f1415d340c7de7d37bfa5119d88,porokeratosis actinic,benign,3,atlas_dermatologico,True,0,light,0.0052376417,0,0.011264443,0,0.15005769,0
+31c42f79bb918fe1d8ef35b553e7d8cf,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.8233343,1,0.74025357,1,0.9849526,1
+9d5e4780260cf2955e3e0e783cb21247,kaposi sarcoma,malignant,2,dermaamin,True,1,light,0.8331346,1,0.6387531,1,0.8227991,1
+805da8fa28da5d9bf276d1c29dde3098,halo nevus,benign,1,dermaamin,True,0,light,0.00055363914,0,1.6179016e-05,0,0.00015910703,0
+13563b4c006e5cae101e869d99e8d036,nevocytic nevus,benign,2,dermaamin,True,0,light,0.027710179,0,0.0038046765,0,0.003606767,0
+e3e180ecaeadef19fd487caab7655316,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.9968124,1,0.33203265,0,0.9947038,1
+20851c52ed096af52a69bb5a2670c505,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.9807593,1,0.9982352,1,0.99992955,1
+b0834b3d13110e14deb33367151559c8,epidermal nevus,benign,2,dermaamin,True,0,light,0.08850058,0,0.3247354,0,0.04095132,0
+0a7d0e3f4df5d8e69dc3763ae9ba8d96,halo nevus,benign,2,dermaamin,True,0,light,0.010072471,0,0.002177299,0,0.017579848,0
+2da89b781d450fc5c6b768f6290d1243,pyogenic granuloma,benign,1,dermaamin,True,0,light,0.008604526,0,0.00058178825,0,0.037211265,0
+6fba1ba992dd21cd3eaaf1ecacaf291d,melanoma,malignant,2,dermaamin,True,1,light,0.92706245,1,0.9428387,1,0.9865154,1
+079f0432663b4144b93a6a0403fd21ff,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.9966133,1,0.996548,1,0.9852872,1
+0e802991cd0257f69f62adedb41152f8,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.8830691,1,0.22214322,0,0.5176895,0
+0585f181e556e00195b5cd00f19b18ad,granuloma pyogenic,benign,2,atlas_dermatologico,True,0,light,0.09787565,0,0.06021775,0,0.0077251242,0
+4a42c72a20a24c80ee1d43aca4a1e498,basal cell carcinoma,malignant,3,dermaamin,True,1,light,0.99713755,1,0.9997967,1,0.99981874,1
+185ae0e5acbb25166758dc72e385d3aa,actinic keratosis,malignant,2,dermaamin,True,1,light,0.7124112,1,0.5001635,1,0.60819566,1
+f6ccdc5b72ec1c8360ca3625c6caae82,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.99929535,1,0.9981487,1,0.9998597,1
+00c67e6f49ebec99a9db8dc74064cbd3,actinic keratosis,malignant,2,dermaamin,True,1,light,0.98585236,1,0.97582096,1,0.9755602,1
+f10d67d36e9b1db7df7d4f44b3126b28,mucous cyst,benign,2,dermaamin,True,0,light,0.0071508046,0,0.034414023,0,0.18368812,0
+41c04ddd82aea245cdf7e98a0ce82ece,nevocytic nevus,benign,2,dermaamin,True,0,light,0.13588572,0,0.09805442,0,0.07838235,0
+ebddf635594d950f3e61005f756c4530,lentigo maligna,malignant,1,dermaamin,True,1,light,0.8498675,1,0.81465185,1,0.7501254,1
+a8ffa90c01aaf037a5a965209eafef6f,malignant melanoma,malignant,2,dermaamin,True,1,light,0.8231076,1,0.9992304,1,0.9761673,1
+a7d96aa10f75ec5c93c09a6bfbbc7fd7,actinic keratosis,malignant,1,dermaamin,True,1,light,0.99021065,1,0.99823654,1,0.99909663,1
+8824a77597e15d28293ea83e190ce68f,milia,benign,2,dermaamin,True,0,light,0.0077566816,0,0.030158186,0,0.036886826,0
+d3503da01b612ccb8cdeb1d72fb00298,malignant melanoma,malignant,2,dermaamin,True,1,light,0.98955554,1,0.99929154,1,0.9982279,1
+7fc0fd4fb86200dc3cb36c4d07573b1e,port wine stain,benign,2,dermaamin,True,0,light,0.88114786,1,0.32485285,0,0.7774331,1
+61e967e964a434001e4336abac0b6717,pilomatricoma,benign,2,dermaamin,True,0,light,0.0043952214,0,0.00883659,0,0.012458919,0
+d544e100dbe054c62df2d7df61cc95d8,becker nevus,benign,1,dermaamin,True,0,light,0.054573204,0,0.05484894,0,0.053941846,0
+d9f812b38d451cd2ecdfea22ce8d133c,becker nevus,benign,2,dermaamin,True,0,light,0.14714295,0,0.03682642,0,0.19429602,0
+3041e7e1be8d1c4c4eb6ac470e6ecb8f,halo nevus,benign,3,dermaamin,True,0,light,0.003917355,0,0.014197596,0,0.0019999603,0
+50c5fdef946e0cd8ef022a82c6167381,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.97931904,1,0.89699775,1,0.8501166,1
+f711b066923256aee2aa897848b58ece,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.41700336,1,0.937161,1,0.9657601,1
+2579d2594790cb42b7e701c279c2cf91,melanoma,malignant,1,dermaamin,True,1,light,0.55498964,1,0.97896135,1,0.87336236,1
+7eb72f83e8c15e7f1c4d3facd0abfa8f,melanoma,malignant,2,dermaamin,True,1,light,0.6753719,1,0.32295346,0,0.9551811,1
+8a539794b96a6bf2b5ae4d1f53d3faa5,dermatofibroma,benign,2,dermaamin,True,0,light,0.0061184964,0,0.0030754267,0,0.0029513414,0
+98feee4e79ef8312db7e5604d95ad66f,port wine stain,benign,3,dermaamin,True,0,light,0.00023263847,0,0.0052242153,0,0.00024344213,0
+d4c2fc8deaeb6545a9fe1db26254a955,lymphangioma,benign,3,dermaamin,True,0,light,0.9845664,1,0.86696386,1,0.69388753,1
+063e8484c60d38b357b37f20054a32c7,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.9970137,1,0.9954993,1,0.9995939,1
+37f690a927de69201eb6bc760b59985f,porokeratosis actinic,benign,3,atlas_dermatologico,True,0,light,0.06286206,0,0.029464446,0,0.09857633,0
+cfd618bd9e96d0c244f295afaff7a388,pilar cyst,benign,3,dermaamin,True,0,light,0.02272999,0,0.062616184,0,0.6887644,1
+df0ccf61a18dd7434630862455337495,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.74348783,1,0.41897598,0,0.5954661,1
+5616f246d079e208cb3f88c97eb6025d,port wine stain,benign,2,dermaamin,True,0,light,0.4909448,1,0.48276535,1,0.043270554,0
+529a6cffdb3142103c2303ba6d45460e,milia,benign,2,dermaamin,True,0,light,0.07887437,0,0.077797264,0,0.15873976,0
+b995b00ca0f6e3a5ac881db2d40a5c34,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.88043153,1,0.92652375,1,0.9808928,1
+4671abd39777720a68af5591bd8cbb17,actinic keratosis,malignant,1,dermaamin,True,1,light,0.41852027,1,0.9293794,1,0.7880267,1
+3a9e8348a8c8673250c009cd940bd082,pyogenic granuloma,benign,2,dermaamin,True,0,light,0.938197,1,0.41539207,0,0.76708007,1
+1a0c9c273d706d38e5a25149e0a37971,basal cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.15570948,0,0.14773396,0,0.3731652,0
+e69d745cba729ab9a5c7c8fc46dc04ab,mucous cyst,benign,1,dermaamin,True,0,light,0.1743892,0,0.08427127,0,0.02100056,0
+21a85638fd9420f2dab59c2fdd3ff49d,dermatofibroma,benign,1,dermaamin,True,0,light,0.0058994666,0,0.020224584,0,0.04851616,0
+057a18ef59ca4313fc8ca879c5094f13,porokeratosis of mibelli,benign,3,dermaamin,True,0,light,0.57364404,1,0.37346652,0,0.6790315,1
+db019be21b0b9773a97b4e996f9d14c9,lymphangioma,benign,3,dermaamin,True,0,light,0.039456252,0,0.14130315,0,0.006435562,0
+961ccbc7f5506fc49c62140f634de8ce,port wine stain,benign,1,dermaamin,True,0,light,0.008197038,0,0.058803573,0,0.027227523,0
+7a1b181c656129f67038293a095e7c51,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.009073261,0,0.006816594,0,0.014899014,0
+d2e96d346577a155b0125dda66b16395,basal cell carcinoma,malignant,1,dermaamin,True,1,light,0.5926616,1,0.15555996,0,0.40477565,0
+77c4fb940bcfe85ddb8e2a65d13ee847,squamous cell carcinoma,malignant,3,dermaamin,True,1,light,0.0303848,0,0.38245136,0,0.42377117,0
+f404798a84166b1a227fd71716ffd615,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.6945565,1,0.9167918,1,0.58357954,1
+467b2ac03723ec804ecb709da4a5bb16,superficial spreading melanoma ssm,malignant,3,dermaamin,True,1,light,0.99622667,1,0.9978752,1,0.9997503,1
+85f9b49f753224a9a20c6fb66169335b,melanoma,malignant,2,dermaamin,True,1,light,0.97213787,1,0.9471484,1,0.9248303,1
+bb2e052ba0951cf787b9e831ab2a5b10,superficial spreading melanoma ssm,malignant,1,dermaamin,True,1,light,0.92497003,1,0.90900695,1,0.9734483,1
+925ad6d312f71a30cdb5c5e4e773d8a8,solid cystic basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.44728717,1,0.18033355,0,0.84127635,1
+ef6840d838979ca91fc496ec95059ab8,pilar cyst,benign,2,dermaamin,True,0,light,0.16632308,0,0.008885256,0,0.19576238,0
+01bebaa9dd8897bcab5aa8b16a5bfce3,dermatofibroma,benign,3,dermaamin,True,0,light,0.18124461,1,0.28549436,0,0.8819042,1
+e5c82d28f05a70b9d9a85a6c9f087976,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.9153988,1,0.9752524,1,0.93968624,1
+3df276853316c739d7138740071bde7f,prurigo nodularis,benign,2,dermaamin,True,0,light,0.064501345,0,0.066774726,0,0.21594633,0
+b1881c3f24c95c6950b3d9e131406edb,prurigo nodularis,benign,1,dermaamin,True,0,light,0.15615243,0,0.13352717,0,0.7992075,1
+f665fb18ebbfffb55fac28c152548c68,lymphangioma,benign,3,dermaamin,True,0,light,0.0022654426,0,0.005215356,0,0.0071522202,0
+67deaaed2a283f6cb162a5ce45f67f7f,squamous cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.9773976,1,0.9918969,1,0.9963607,1
+e66f752ef5a39908b8ad993df12d465d,port wine stain,benign,3,dermaamin,True,0,light,0.1081757,0,0.8980738,1,0.6611386,1
+c819e82dc15ddf2d0ceb08515f303123,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.9873984,1,0.9406953,1,0.9881092,1
+517c9627617ef9e5689e364ee5d88069,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.9511526,1,0.99692804,1,0.97435385,1
+5b80aba14b5caf42e854d17d3cdf2df2,basal cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.9177812,1,0.96606266,1,0.99975055,1
+c34aa097fc66d6198e995023d6276699,nevus sebaceous of jadassohn,benign,3,dermaamin,True,0,light,0.32910123,1,0.10864928,0,0.5995529,1
+d148dc8bb0d3311bff9f7237ff9a8188,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.93492436,1,0.70510954,1,0.9871516,1
+8627608bdfc5b904a0fbc23d86716e86,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.0031426733,0,0.019303309,0,0.0040899455,0
+cf5496e725b8060ecd0cc13d63be00e0,actinic keratosis,malignant,3,dermaamin,True,1,light,0.94845456,1,0.95375866,1,0.96137947,1
+afca3923f6b792b9b027e78c65cf9764,pilomatricoma,benign,3,dermaamin,True,0,light,0.62762964,1,0.8227706,1,0.14523955,0
+736143719650b30bb48965ee67c3ee4e,basal cell carcinoma,malignant,3,dermaamin,True,1,light,0.99941206,1,0.99987495,1,0.9970944,1
+bbf7ad746b18c2968b664e4d0b70b6f8,basal cell carcinoma,malignant,1,dermaamin,True,1,light,0.96358633,1,0.9139848,1,0.92764354,1
+c36abe2db70469f33b862a4c7757c2fe,actinic keratosis,malignant,2,dermaamin,True,1,light,0.99970275,1,0.99906975,1,0.9993375,1
+8c221e093907ad7ac2864d40ac3de5b3,port wine stain,benign,3,dermaamin,True,0,light,0.16096388,0,0.09325164,0,0.028256893,0
+0335f86b43703c613d0678ad8be337b6,dermatofibroma,benign,1,dermaamin,True,0,light,0.016050883,0,0.0063121775,0,0.017332535,0
+07360bff59d68a64fe7e279625a4bbd4,squamous cell carcinoma,malignant,3,dermaamin,True,1,light,0.89380485,1,0.57909685,1,0.8444289,1
+855091d4e9e28177eddbe7528da50f52,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.9249315,1,0.95868325,1,0.85806197,1
+b536c3c3111a2ebb815a8710a89efc5a,telangiectases,benign,2,dermaamin,True,0,light,0.023265632,0,0.0183301,0,0.2350931,0
+8d7d69353979c66faac2f9e5fbdfe348,seborrheic keratosis,benign,2,dermaamin,True,0,light,0.94595003,1,0.9130507,1,0.6206823,1
+b1c539dfccb80e6a29a706711b0daa98,nevus sebaceous of jadassohn,benign,1,dermaamin,True,0,light,0.0003374442,0,0.00020361732,0,0.0055144913,0
+43a4b56ad73ed20ddb1d5936ec77bde8,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.23599303,1,0.78520405,1,0.8894858,1
+a267e3a6067ffcd4ff5df79ae3190383,milia,benign,2,dermaamin,True,0,light,0.021655519,0,0.023316203,0,0.15274744,0
+b0cd8c1027cc87f02dadb783c347dabc,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.95682585,1,0.9566203,1,0.9946292,1
+5996d25125933179e1ecea64715deb45,milia,benign,3,atlas_dermatologico,True,0,light,0.00016315871,0,8.6224834e-05,0,0.004085805,0
+1f58fcc8c354bd3c8277824f2abc6d0f,fordyce spots,benign,2,atlas_dermatologico,True,0,light,0.018642591,0,0.018594833,0,0.0014274707,0
+15ab45bcef4ca5f5ddf2d4305a14f885,kaposi sarcoma,malignant,3,atlas_dermatologico,True,1,light,0.010625127,0,0.01530427,0,0.20979148,0
+49d972675c4d3997aa2e8186bf6a06c6,solid cystic basal cell carcinoma,malignant,1,dermaamin,True,1,light,0.81904334,1,0.9315949,1,0.986392,1
+da90292bc5bfffe960bd3c3d4767a846,granuloma pyogenic,benign,3,atlas_dermatologico,True,0,light,0.20069215,1,0.14337748,0,0.06760749,0
+f0bad4eac2969ce9efe3116bda407e70,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.5919064,1,0.7128573,1,0.44551674,0
+284637a7b1a26bfbec38ce572f3a063b,porokeratosis actinic,benign,3,dermaamin,True,0,light,0.0059446576,0,0.18011011,0,0.052132737,0
+495130692b7ed3c7f9397d9c76e225e3,porokeratosis actinic,benign,2,atlas_dermatologico,True,0,light,0.0008547287,0,0.00015154078,0,0.06621334,0
+bfb6b1bace873ed26a0f69d6bfde27ba,melanoma,malignant,3,dermaamin,True,1,light,0.041253746,0,0.07737916,0,0.2606765,0
+697b984c46c3ee6e0ced7a87e449a8dc,nevocytic nevus,benign,1,dermaamin,True,0,light,0.0075854994,0,0.0058191735,0,0.06526121,0
+11cb4d29089593c5b407998f41a46ca6,kaposi sarcoma,malignant,3,dermaamin,True,1,light,0.8068079,1,0.72281915,1,0.93419576,1
+10cacf2e0873ae8f01f0f13202545ff7,actinic keratosis,malignant,1,dermaamin,True,1,light,0.10278642,0,0.004739229,0,0.051848374,0
+1699ebcab2744039385ca91482fb4364,porokeratosis of mibelli,benign,2,dermaamin,True,0,light,0.673041,1,0.7939221,1,0.4627312,0
+7594f06ae855c9dc3e96f76701168ee9,syringoma,benign,2,dermaamin,True,0,light,0.30279222,1,0.26854527,0,0.28455368,0
+32f9baf164c8c1ced611cba6def3b2d8,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.9456142,1,0.67310005,1,0.9895474,1
+0a07b5a38573468dbd4d503d6f1e800b,melanoma,malignant,2,dermaamin,True,1,light,0.970363,1,0.89322513,1,0.9745685,1
+0f644501a2c12e1bf8edf3ac59103ae4,malignant melanoma,malignant,2,dermaamin,True,1,light,0.7245049,1,0.90111697,1,0.5229905,0
+36e842fa0046f02248140aaf668d111a,kaposi sarcoma,malignant,1,dermaamin,True,1,light,0.0040408573,0,0.0006274296,0,0.015766103,0
+a9774d79170b2b5fef7627127f7ac524,squamous cell carcinoma,malignant,2,atlas_dermatologico,True,1,light,0.814184,1,0.9878092,1,0.9924204,1
+41dffc4224be2a0a9b2b31243755b1ae,basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.7931542,1,0.5013417,1,0.93458813,1
+dec811bc9afafa9d870960fc31a1d11d,lymphangioma,benign,1,dermaamin,True,0,light,0.08410274,0,0.061258286,0,0.08642756,0
+34a8688a08a03afb29d5cf253c6547ff,telangiectases,benign,1,dermaamin,True,0,light,0.20812531,1,0.046370372,0,0.14817245,0
+39f2c7532c560b9665bd06b2956d3acd,solid cystic basal cell carcinoma,malignant,2,dermaamin,True,1,light,0.477853,1,0.78589094,1,0.87459284,1
+fd341aaafca422649fcbb11334a022a8,pilar cyst,benign,2,dermaamin,True,0,light,0.33346596,1,0.16540724,0,0.6175308,1
+169e80201d74ace7a656554f30e2bd95,pilar cyst,benign,2,dermaamin,True,0,light,0.51888293,1,0.22574188,0,0.05038229,0
+8d5ff52807e2603f38f1b4a82f065a48,nevus sebaceous of jadassohn,benign,3,dermaamin,True,0,light,0.010630522,0,0.0036853394,0,0.01156616,0
+44c91c12f8b40bdad75905d0a51553e8,basal cell carcinoma,malignant,3,dermaamin,True,1,light,0.91720855,1,0.9672491,1,0.97737676,1
+35abeea0d1d56e4a0b1720dea555ec99,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.5138043,1,0.94950885,1,0.8903793,1
+3db45506b78666259893065a9810913f,syringoma,benign,3,atlas_dermatologico,True,0,light,0.016483104,0,0.002650686,0,0.058117393,0
+0ac87111c95a35bccf902556b5d56f56,kaposi sarcoma,malignant,3,dermaamin,True,1,light,0.35650262,1,0.24443978,0,0.49862236,0
+d33a7aeb01b93a01a30887eb38ee19f8,basal cell carcinoma,malignant,1,atlas_dermatologico,True,1,light,0.95746243,1,0.9378598,1,0.73897815,1
+cf7826024d17bb34a91a1ab10f490413,squamous cell carcinoma,malignant,3,dermaamin,True,1,light,0.3042992,1,0.22667885,0,0.8417539,1
+8e4316c8cc5208eac7a1405d66cb401e,melanoma,malignant,3,atlas_dermatologico,True,1,light,0.33527824,1,0.6331356,1,0.009075576,0
+94e13acda71bc8d340d30f23dedcecf3,pilar cyst,benign,2,dermaamin,True,0,light,0.5826284,1,0.83038795,1,0.9589076,1
+17d220d256211aeff23230af4f1bc977,mycosis fungoides,malignant,1,dermaamin,True,1,light,0.69060904,1,0.9215917,1,0.93947226,1
+747b8f949339f0b995a1d0203d2c3f31,naevus comedonicus,benign,2,dermaamin,True,0,light,0.8165916,1,0.8521843,1,0.090659745,0
+c41643194aa3caf3969d201020f5ec12,halo nevus,benign,3,dermaamin,True,0,light,0.010720867,0,0.0066693546,0,0.0722385,0
+25d23d51892cbe61aa9ec03457b6fad4,squamous cell carcinoma,malignant,1,dermaamin,True,1,light,0.96410286,1,0.93732375,1,0.9694388,1
+d58c221e8370e2658aebfc502609aa18,squamous cell carcinoma,malignant,2,dermaamin,True,1,light,0.10154017,0,0.00524079,0,0.63072896,1
+2fb99937ca6b73a7902fbd118e056d92,basal cell carcinoma,malignant,3,atlas_dermatologico,True,1,light,0.09742918,0,0.21697538,0,0.7703277,1
+9965621eb0e381dc51db0ffa0b3033e7,actinic keratosis,malignant,2,dermaamin,True,1,light,0.39309692,1,0.9719071,1,0.9155669,1
+b28450c55ea4e0d0b075c6e87c9119d3,port wine stain,benign,1,dermaamin,True,0,light,0.06224999,0,0.11081453,0,0.015032572,0
+d17f05c8647ec75327ed5023d245e85a,mycosis fungoides,malignant,1,dermaamin,True,1,light,0.8864471,1,0.9151306,1,0.8452627,1
+9d5a90fa3f6934608add10e698001760,prurigo nodularis,benign,3,dermaamin,True,0,light,0.5122234,1,0.38913044,0,0.46380103,0
+5183f2de2bc830cec21983a412ae7e9e,nevus sebaceous of jadassohn,benign,1,dermaamin,True,0,light,5.0944245e-06,0,3.1648833e-06,0,0.0014359006,0
+0c0700fc7177d09e2df0c6658288cf8f,basal cell carcinoma,malignant,3,dermaamin,True,1,light,0.8431727,1,0.96279484,1,0.79692334,1
+cee1515c2a95ad0ba3d8ef577439feaa,basal cell carcinoma morpheiform,malignant,2,dermaamin,True,1,light,0.96638966,1,0.9940394,1,0.99913365,1
+d6724ea9a612cad101326b4809f1defa,porokeratosis of mibelli,benign,1,dermaamin,True,0,light,0.51352763,1,0.020125201,0,0.18687305,0
+3e1bc42db9faa46f59f192554f109d54,port wine stain,benign,4,dermaamin,True,0,dark,0.005846789,0,0.09785011,0,0.0024532685,0
+6783ebf33d6994ac3b8426c83c37e34f,mucous cyst,benign,5,dermaamin,True,0,dark,0.15854272,0,0.1177936,0,0.039341114,0
+2bad4c856e10e29dcb76b7e1ad11ec51,actinic keratosis,malignant,5,dermaamin,True,1,dark,0.9581718,1,0.95040274,1,0.9994803,1
+9e555077493565a25648af77a1da5e06,lentigo maligna,malignant,5,dermaamin,True,1,dark,0.5960536,1,0.4340377,0,0.7014174,1
+4ba7898548e5321a0f0c5a4a5317386b,mycosis fungoides,malignant,4,dermaamin,True,1,dark,0.006658512,0,0.015933001,0,0.047000922,0
+1dcc2fb45c366dafbb1f45c0e8afd3bd,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.3726457,1,0.94531393,1,0.55771357,0
+11ff0a5d68ae06faa047fe33425b6953,basal cell carcinoma,malignant,6,dermaamin,True,1,dark,0.20139673,1,0.19075693,0,0.19474429,0
+6aea696924bef3022f48e61353a4de8a,syringoma,benign,4,dermaamin,True,0,dark,0.00010871917,0,0.00076424103,0,0.002352136,0
+1a9e904ebc92a8322d12a24a79b02b61,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.99195343,1,0.7608307,1,0.8023333,1
+ddc8eaaf09188277072ee805cb73c8da,prurigo nodularis,benign,4,atlas_dermatologico,True,0,dark,0.03605753,0,0.0014845295,0,0.0035661976,0
+fd1fa18a3033459631670d50b9b5bfc9,melanoma,malignant,4,atlas_dermatologico,True,1,dark,0.985288,1,0.6704282,1,0.99063325,1
+dd7b358a3a6d9134abd1271322b5ee99,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.06531804,0,0.6047089,1,0.16105516,0
+b5f1a2dd12b70470be98ed6311bd7a51,granuloma pyogenic,benign,4,dermaamin,True,0,dark,0.015005442,0,0.019557362,0,0.17313267,0
+d2e964c0ea88db1b47f3a4dca86a6ebd,mycosis fungoides,malignant,4,atlas_dermatologico,True,1,dark,0.7145817,1,0.94017214,1,0.908527,1
+58e381db621adcc7dfb8d6755a61bccd,lymphangioma,benign,4,atlas_dermatologico,True,0,dark,8.471898e-05,0,4.7489288e-05,0,0.00053529354,0
+73ac23918c9537a8c792938b64f779e0,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.6909354,1,0.136524,0,0.18434031,0
+c7aac9b9850c541b1cf2619c7cec8d06,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9592319,1,0.9286453,1,0.77288616,1
+c194978ce025c8b827df395ea10ae20e,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.8227707,1,0.061904196,0,0.58811826,1
+021be051ebe558ea89ee253538392a5a,fordyce spots,benign,4,dermaamin,True,0,dark,0.7363668,1,0.7069301,1,0.98776764,1
+6a0264fec349d4487c83a53bc8d5d690,halo nevus,benign,4,dermaamin,True,0,dark,7.648312e-05,0,3.279277e-05,0,0.0017526845,0
+703570989b650f8f7b26a857eec355b2,pilar cyst,benign,5,dermaamin,True,0,dark,0.00082944136,0,0.007853057,0,0.0030094006,0
+e520e4def3c3276b791424d53cd3df47,squamous cell carcinoma,malignant,5,dermaamin,True,1,dark,0.9992204,1,0.9982589,1,0.9981761,1
+0fdf33ad3befb50b72464bc515abc9e3,granuloma pyogenic,benign,4,dermaamin,True,0,dark,0.9818648,1,0.29910865,0,0.99832886,1
+e6919d4f7cf524992736b9a0cb7b2589,dermatofibroma,benign,4,dermaamin,True,0,dark,0.009053082,0,0.020644654,0,0.03294501,0
+e90a0c87b743d90740e477d96ba5d24c,squamous cell carcinoma,malignant,5,dermaamin,True,1,dark,0.91589236,1,0.89758235,1,0.49376655,0
+fea934c879b17f313d3215f548950481,disseminated actinic porokeratosis,benign,4,dermaamin,True,0,dark,0.5093787,1,0.7198414,1,0.1645007,0
+11bad1ca50668e9a7d6aee6b69d3bc47,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.49304867,1,0.49339598,1,0.6631251,1
+3a2548935342032a9aff94b776e31c1d,basal cell carcinoma,malignant,6,atlas_dermatologico,True,1,dark,0.9585413,1,0.9895214,1,0.99469405,1
+bd85f10bfd60f2577b764e509c7ed296,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.70943916,1,0.9296856,1,0.5555899,0
+dee91df31211c000479ccabce17807b9,congenital nevus,benign,4,dermaamin,True,0,dark,0.040872365,0,0.0089534735,0,0.20237127,0
+f9bddb7ca61918b457111494fbb48d4f,kaposi sarcoma,malignant,4,atlas_dermatologico,True,1,dark,0.98206353,1,0.97500026,1,0.9918216,1
+dec2d1ae044897a3eae71fae8a9bc154,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9973219,1,0.99970263,1,0.99975175,1
+cd7f993c744005f0dea757271c01bd71,syringoma,benign,4,dermaamin,True,0,dark,0.0013831543,0,0.0073744874,0,0.0040947553,0
+95189ee05b838eae30e5e28a3e2b28cc,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.85298467,1,0.90920013,1,0.94050133,1
+931d34dec55210d6241da6b512f0110e,halo nevus,benign,4,dermaamin,True,0,dark,0.89247394,1,0.7372237,1,0.85022956,1
+ffe6dea0a2fca93de83bb3172639eea0,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.76942205,1,0.6262358,1,0.2317443,0
+344cf83a64c8312aa83a952f87ede69e,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.98213506,1,0.9986136,1,0.99418336,1
+acb264b31d70f98301b812a134879bbf,basal cell carcinoma,malignant,4,dermaamin,True,1,dark,0.90118194,1,0.9379114,1,0.5291906,0
+91865b45a367c49a4ee9d990322d4947,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.94971484,1,0.9703438,1,0.97441757,1
+22c44b647b4b1d9a110cb159b1674183,becker nevus,benign,4,dermaamin,True,0,dark,0.0028217137,0,0.00060043734,0,0.0014611864,0
+002714e65a78f16fb05bc0aa95ea9761,syringoma,benign,4,dermaamin,True,0,dark,0.3397303,1,0.11652412,0,0.64894086,1
+cbbe4cd020233738da525e18a670e6c4,milia,benign,5,dermaamin,True,0,dark,0.013720558,0,0.01774209,0,0.33944917,0
+2dc262a2cfe7ec4b3d15971b9b391808,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9441242,1,0.9893757,1,0.9960503,1
+998ab155036c1e9bee491e7f41eb629b,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.99767786,1,0.9950218,1,0.99946064,1
+3c38201c033b1c4b5f33d75d248a5362,epidermal nevus,benign,4,dermaamin,True,0,dark,0.0018419113,0,0.0044230474,0,0.005288809,0
+5199cceebe2d23bbae855ea7dda2418b,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9874281,1,0.98464763,1,0.9389609,1
+31d8ba6f0c4ee14ae2931cdd2695cab8,porokeratosis of mibelli,benign,4,dermaamin,True,0,dark,0.58725923,1,0.09237702,0,0.47847453,0
+6729f41b841e60ac27d662961c5ef703,mycosis fungoides,malignant,6,dermaamin,True,1,dark,0.10158301,0,0.9656055,1,0.92062503,1
+967a8b6daeb91f97027f409fe778b714,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.98932236,1,0.9960568,1,0.9852152,1
+7a2e6969eb645f2aced2aaa7b309b573,melanoma,malignant,4,dermaamin,True,1,dark,0.9900114,1,0.9800568,1,0.99488044,1
+de24cc0b5dc20eccdd67e7a60c8a1fa9,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9983039,1,0.80675143,1,0.9956026,1
+c23144bedb535e724933393a1c32dde4,mycosis fungoides,malignant,4,dermaamin,True,1,dark,0.076423265,0,0.24649994,0,0.3632899,0
+8c3d26edb18555bbc6146f3581a66d82,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9935968,1,0.98142976,1,0.9790781,1
+66f84860d3920287b8093d95dd49162a,telangiectases,benign,4,atlas_dermatologico,True,0,dark,0.0035988346,0,0.0253602,0,0.00048791707,0
+aae474e9c797f5bd5cd7956b479e6622,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.9870595,1,0.9600467,1,0.99473983,1
+a4df5fa2bab38ee98922e0fbc586b93f,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.19148633,1,0.14453702,0,0.97762376,1
+f5289a44be7bbf579e192c12774390c2,halo nevus,benign,4,dermaamin,True,0,dark,0.0287214,0,0.0007746812,0,0.031053638,0
+4fa9a2f6266c5e685bbce85809b99bee,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.98398095,1,0.9394289,1,0.99896395,1
+1035f09922e702b21f1650279ff4a0ab,pilar cyst,benign,5,atlas_dermatologico,True,0,dark,0.5706459,1,0.010702958,0,0.19700684,0
+a53466176187c41d414de8c9874bd4ce,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.93018794,1,0.92997605,1,0.97036874,1
+0cbdf45e52b3137a785cc575e8b4bb53,mycosis fungoides,malignant,4,atlas_dermatologico,True,1,dark,0.22483918,1,0.86930555,1,0.22240245,0
+e82f93dd7a3aa3a6b8f29fa1104a26cb,fordyce spots,benign,4,dermaamin,True,0,dark,0.00688161,0,0.012781424,0,0.05527203,0
+ba50c75cb5701c4f29b7f662510fca0a,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.18498893,1,0.68537736,1,0.84262156,1
+a7b369363d6ef8a79b56bdb8629214f9,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.5622614,1,0.67939675,1,0.6078051,1
+52b87171653545584807c202b61fcbdd,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.7731934,1,0.50072235,1,0.8726901,1
+a741bce58cf478035b530343f1bd0646,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.014452069,0,0.0025876162,0,0.040263787,0
+e809c553f8d8d5583e4fd26aef02dbb3,milia,benign,5,dermaamin,True,0,dark,0.25688234,1,0.035985332,0,0.16684183,0
+e642ea55ce353ec974309c87f4da7373,kaposi sarcoma,malignant,5,dermaamin,True,1,dark,0.050457437,0,0.2107952,0,0.83261013,1
+f51aae6b3d3b76b975070baac2145672,seborrheic keratosis,benign,6,dermaamin,True,0,dark,0.0087893475,0,0.00021978944,0,0.012922103,0
+ab6f88d273564516c297046fe9ad1c81,kaposi sarcoma,malignant,5,atlas_dermatologico,True,1,dark,0.7707092,1,0.54152536,1,0.8525836,1
+bebe28df15b1511d462e21666d9ed9c1,prurigo nodularis,benign,4,atlas_dermatologico,True,0,dark,0.03536645,0,0.0020430107,0,0.0006416594,0
+25f0286ffedff3a8a17bcdb8f220cdaf,melanoma,malignant,4,dermaamin,True,1,dark,0.51716584,1,0.1134196,0,0.8068702,1
+4ef4e764a2ae0de2bd5d15affdf8cc20,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.69022727,1,0.9893884,1,0.998711,1
+a71a6323af091b6aca412a60efed403f,mucous cyst,benign,5,dermaamin,True,0,dark,0.024405679,0,0.124422796,0,0.20367123,0
+b487fe9d3636c4e36664828253959b78,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.92778635,1,0.7399106,1,0.9680521,1
+1310cc8b1b8c42def1258073b85b99d4,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.0033565785,0,0.085535966,0,0.0834044,0
+2dde520367328e9ca2433a16ae82ed4a,lymphangioma,benign,4,dermaamin,True,0,dark,0.99808794,1,0.93842506,1,0.7850056,1
+ba91d5fb3912773dbcc64434d8f129a7,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.0011336359,0,0.0052766316,0,0.017578695,0
+b7948589620ceb4bdd56002e51d0c0b0,actinic keratosis,malignant,5,dermaamin,True,1,dark,0.8032617,1,0.91023064,1,0.908261,1
+a72a10a9c7ba7a9dcd3e273e542993d7,halo nevus,benign,4,dermaamin,True,0,dark,0.030619238,0,0.0044364077,0,0.03025471,0
+8d47665dd04c83496fad63942b78f1ff,prurigo nodularis,benign,4,dermaamin,True,0,dark,0.05695483,0,0.00828056,0,0.10906847,0
+6cffc5468287dbcd08d253d0dd512dc5,basal cell carcinoma,malignant,4,dermaamin,True,1,dark,0.19380303,1,0.6844193,1,0.21471393,0
+f8c6615c8c5af9d278d291b67f12c37e,naevus comedonicus,benign,6,dermaamin,True,0,dark,0.9866975,1,0.9913765,1,0.99973005,1
+5e7d0cf1d8901eea8361b2be45a6fec2,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.6877844,1,0.9895399,1,0.9887425,1
+dfdf97f163cb5f16f9828b6f650d71b6,naevus comedonicus,benign,4,atlas_dermatologico,True,0,dark,0.0026631637,0,0.00073294534,0,0.004892112,0
+b1f5e53bd14607b73779265e8ba0acd4,mycosis fungoides,malignant,4,atlas_dermatologico,True,1,dark,0.8198808,1,0.7531916,1,0.85283303,1
+e2d169e32d36ab5e938f8c73245fa3d9,prurigo nodularis,benign,4,dermaamin,True,0,dark,0.74280035,1,0.87334734,1,0.9898331,1
+45f7fe0e10214e32e890cad9d29d4811,kaposi sarcoma,malignant,6,dermaamin,True,1,dark,0.106380954,0,0.0026550828,0,0.21129486,0
+a852433b45a05261e7d85043c401dfcc,seborrheic keratosis,benign,5,dermaamin,True,0,dark,0.027518433,0,0.0080596395,0,0.11609787,0
+71f2c726e38b6856536cc3bd62984b45,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.67234945,1,0.86799705,1,0.99580044,1
+f94db20d1300270c97ff02dad941d295,porokeratosis actinic,benign,4,dermaamin,True,0,dark,0.0041745952,0,0.00045465192,0,0.009531224,0
+04437cd3092a8922dc9af8100d350431,kaposi sarcoma,malignant,4,atlas_dermatologico,True,1,dark,0.6831296,1,0.5081618,1,0.44070294,0
+65f7b7df48effe3ad7238404ca5318ce,melanoma,malignant,4,atlas_dermatologico,True,1,dark,0.34270144,1,0.7431076,1,0.9786525,1
+26b46628697510ce0ede5851006d5c34,halo nevus,benign,5,dermaamin,True,0,dark,0.005379006,0,0.006773792,0,0.10389459,0
+aee8bcbe869483c7d32cb6b51e9fd2b2,syringoma,benign,6,dermaamin,True,0,dark,0.06367949,0,0.19629917,0,0.06702662,0
+ccca6710869a4978acf55f5101088a88,milia,benign,4,dermaamin,True,0,dark,0.18609147,1,0.016413998,0,0.04158733,0
+f4dbcbc8a3b5110599e23ab3ebd8a6d1,telangiectases,benign,4,dermaamin,True,0,dark,0.055011358,0,0.02564942,0,0.115703404,0
+040794ad6904c725fad83ba619ee853b,syringoma,benign,4,atlas_dermatologico,True,0,dark,0.006531321,0,0.018395554,0,0.04886261,0
+e750fc17a597bf4ecac3321dba9958af,nevus sebaceous of jadassohn,benign,4,dermaamin,True,0,dark,0.0037224921,0,0.00034244443,0,0.01701236,0
+ca23070ee79e5620606e98f44468e240,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.0029183505,0,0.0011450361,0,0.0486882,0
+1186bc81d691487a953153cc0818a28c,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.22863114,1,0.011401149,0,0.03152553,0
+ef83ef20359255fff56ca58d9e8b9797,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.023327058,0,0.007821264,0,0.048893552,0
+0645116845f5973b311d60306626086e,nevus sebaceous of jadassohn,benign,4,dermaamin,True,0,dark,0.03456527,0,0.3154152,0,0.11257761,0
+705a7638cbb13d0d7b36887f9ef20625,porokeratosis actinic,benign,5,atlas_dermatologico,True,0,dark,0.0012834326,0,0.0043987636,0,0.040647738,0
+33184eb4424abaf46843d89c4c408552,squamous cell carcinoma,malignant,6,dermaamin,True,1,dark,0.9663099,1,0.8649205,1,0.9021396,1
+56d32e0e33a13641ea4fd71864c1ac11,syringoma,benign,5,atlas_dermatologico,True,0,dark,2.8873388e-05,0,0.0001407456,0,0.00039709517,0
+8b1aac66f2434dc37c84ba01f2c08605,melanoma,malignant,4,atlas_dermatologico,True,1,dark,0.06483152,0,0.26710322,0,0.6094566,1
+cd1723ac116758cb87a16e7a1a30f270,halo nevus,benign,5,dermaamin,True,0,dark,0.003373538,0,0.4026022,0,0.62358505,1
+543017d891174b7fe9443a4dfa537410,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.40644622,1,0.23406284,0,0.7004655,1
+32a5ecac69adc9fefc35ed907f5c03de,halo nevus,benign,4,dermaamin,True,0,dark,0.0039295927,0,0.034574453,0,0.019187521,0
+4bd61d9c3ec99cdea6d24b0915e2cd12,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.067214176,0,0.04642081,0,0.7260054,1
+4604b4b94303edcaa5a2a4feebae1a96,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.6311411,1,0.5423395,1,0.7559048,1
+f563de4c84fed5c664de85aa37d72f16,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9999982,1,0.99999774,1,0.9999993,1
+03240a4e7050542683306c0f4e30f73f,epidermal nevus,benign,4,dermaamin,True,0,dark,0.022168968,0,0.12867965,0,0.113745995,0
+9796b293f46f9765176bb3740b130771,kaposi sarcoma,malignant,4,atlas_dermatologico,True,1,dark,0.6354364,1,0.92353684,1,0.95110345,1
+4981320ef16be15730f7fce6207c9f88,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.95145655,1,0.9520199,1,0.8890384,1
+44813e1ba162b2e5a2b80a5c0dc0983d,mucous cyst,benign,5,dermaamin,True,0,dark,0.13035944,0,0.7918395,1,0.82738626,1
+42f27c8b4b58fb34592ae57811e8f6ff,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.054319825,0,0.12901813,0,0.45518696,0
+5ca94c02d89651613468462514c5d23b,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.004202753,0,0.00026156838,0,0.0101229735,0
+b024e423de295d22a5f5504c396b6325,seborrheic keratosis,benign,4,dermaamin,True,0,dark,0.99615896,1,0.99867934,1,0.9846501,1
+21d68e24071c5b6735d7220c15993b46,pilomatricoma,benign,4,dermaamin,True,0,dark,0.8321473,1,0.14863282,0,0.79270524,1
+0578665c39dc6894727113faf12b9777,milia,benign,4,dermaamin,True,0,dark,0.059617914,0,0.0033188502,0,0.30322778,0
+63e0685973933ee91da246a5bfdb7877,porokeratosis of mibelli,benign,4,dermaamin,True,0,dark,0.0484892,0,0.3881998,0,0.035060853,0
+673e2daccb06374f11b9bf5110fb9550,mycosis fungoides,malignant,4,atlas_dermatologico,True,1,dark,0.96158767,1,0.9936603,1,0.945919,1
+74a2d7b3c01c63f68614c48270507f89,prurigo nodularis,benign,4,atlas_dermatologico,True,0,dark,0.9048548,1,0.6005833,1,0.23037542,0
+49ed416e5f1dc646ecbaf99b23b48095,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.8186884,1,0.7821093,1,0.922272,1
+37d5efb3f304b6bd0472dde58bd78b5a,fordyce spots,benign,4,atlas_dermatologico,True,0,dark,0.08215047,0,0.04526148,0,0.059761997,0
+cb6e87b6174f470f8e303f7ddefad7f5,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.013518979,0,0.049250368,0,0.3721367,0
+d2bf94754da3228049ba1ebb97e8b496,nevus sebaceous of jadassohn,benign,5,dermaamin,True,0,dark,0.33449784,1,0.058946855,0,0.037402898,0
+37de8e0406609884c1140bf660798d40,melanoma,malignant,5,atlas_dermatologico,True,1,dark,0.17714511,0,0.3844621,0,0.437048,0
+2427f4ddad999d44139aa8b91e937885,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.7867434,1,0.9638627,1,0.98433834,1
+af64774e30b2dc701e3f2a88348a78dc,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.90920734,1,0.99927205,1,0.9910487,1
+676f64c842eec80eded6a4b7da155a1a,telangiectases,benign,4,dermaamin,True,0,dark,0.78253996,1,0.9697165,1,0.59421986,1
+8469304f4c86bcba90430e4e658ebbff,seborrheic keratosis,benign,4,dermaamin,True,0,dark,0.2723161,1,0.15215255,0,0.54538345,0
+88585fc7b3ebb360c2ca8bc2cdfaf736,lentigo maligna,malignant,4,dermaamin,True,1,dark,0.99151844,1,0.99303234,1,0.9937518,1
+98ebd0568dc1804989f83706c229b5b7,nevocytic nevus,benign,4,dermaamin,True,0,dark,0.0834836,0,0.0057548448,0,0.045159757,0
+454e68bf5705eabf0f4d28fc1dbd77be,superficial spreading melanoma ssm,malignant,6,dermaamin,True,1,dark,0.48949733,1,0.9231997,1,0.77073985,1
+3c31ed63ad8000019cc9821b761ed014,mucous cyst,benign,5,dermaamin,True,0,dark,0.06351662,0,0.03673457,0,0.41230604,0
+9902aff379c7e84d797c4ea49c697137,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.00032367618,0,0.00013526542,0,0.012271159,0
+aba082609e966daf665ccfbb264c226f,squamous cell carcinoma,malignant,6,dermaamin,True,1,dark,0.97448426,1,0.91966265,1,0.14611255,0
+80fae42f56a81c24eae2a8d3152ae6c3,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.89738524,1,0.29019737,0,0.910264,1
+a8583006eb83757f8a183bb8aef23f14,congenital nevus,benign,4,dermaamin,True,0,dark,0.00086578587,0,0.032336544,0,0.1291784,0
+26bc3a48abf2b2bed3334174c1bfe390,porokeratosis of mibelli,benign,6,dermaamin,True,0,dark,0.8589266,1,0.8093081,1,0.9432489,1
+83d314e140426d1a7cd1e915470aa532,pyogenic granuloma,benign,5,dermaamin,True,0,dark,0.0009292742,0,0.00889822,0,0.0008396699,0
+31cb26b7b57b0b6cd4e587861f803d33,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.0011656655,0,0.0012165415,0,0.000930637,0
+1092acf28a8180d8dad85e634a9bddca,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.0059994683,0,0.004300415,0,0.21369414,0
+535e72695bd844f8ef74d4aab4299f33,halo nevus,benign,5,dermaamin,True,0,dark,0.0017647427,0,0.0016762767,0,0.0062361476,0
+9babf34fc0f07684d47a13181944f424,mycosis fungoides,malignant,4,dermaamin,True,1,dark,0.9541322,1,0.88658553,1,0.8270713,1
+2311fe11163e4e84336c53eefb5e24d7,melanoma,malignant,4,atlas_dermatologico,True,1,dark,0.93700016,1,0.9591666,1,0.99679404,1
+e5ad8f497e1246ffd4ef79b930670250,melanoma,malignant,4,dermaamin,True,1,dark,0.8395326,1,0.46775544,0,0.27824387,0
+6a4b03f7cf0e7b6fcc018ea929e4acd5,congenital nevus,benign,4,dermaamin,True,0,dark,0.2703225,1,0.9231634,1,0.82297355,1
+0985c22c8970eba50121bc9f5074a49d,kaposi sarcoma,malignant,5,dermaamin,True,1,dark,0.3172028,1,0.22836384,0,0.18295377,0
+a1d0d8b10e5a4a729c2a6c3fa580521a,becker nevus,benign,6,dermaamin,True,0,dark,0.23908326,1,0.13212703,0,0.67385113,1
+67779d244d362f8c4f089a5b4d4fc989,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.906168,1,0.6353278,1,0.77280104,1
+b3d94ddf1388ed3894ad18ea3fefc880,melanoma,malignant,5,atlas_dermatologico,True,1,dark,0.500481,1,0.47557077,1,0.98176116,1
+8a556d859128eae840cd2c3650819e87,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.03492463,0,0.05217947,0,0.10799268,0
+3c421aa1b1d94df229df3c6ae9a4530a,seborrheic keratosis,benign,6,dermaamin,True,0,dark,0.004786812,0,0.024886789,0,0.03667302,0
+82f3238e5f8ffd2e01ff93a7f5f50442,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.03244404,0,0.057303764,0,0.31392756,0
+ec2f0cecc946b1908d0710666dbf5c97,mucous cyst,benign,4,atlas_dermatologico,True,0,dark,0.06262515,0,0.025769236,0,0.84543526,1
+df8387df4697ebb509e2dfc7d4c0bfb7,kaposi sarcoma,malignant,6,dermaamin,True,1,dark,0.92244697,1,0.9033587,1,0.979498,1
+b1098b20b934997bfc37b366c6bbbf72,halo nevus,benign,4,dermaamin,True,0,dark,0.0012896133,0,0.033443864,0,0.009888255,0
+67712da1f5b9ce22516f618b866aa2bc,becker nevus,benign,4,dermaamin,True,0,dark,0.003234006,0,0.03909047,0,0.005963245,0
+9e9056fd822eb40e875da5573b284c7e,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.64633036,1,0.46216312,0,0.7376947,1
+2a8997223e89bff7fae603f8b3e36419,becker nevus,benign,4,dermaamin,True,0,dark,0.0037635716,0,0.0072271135,0,0.31063634,0
+e64bc4a3e3dfc2db301f0b8c64253da5,melanoma,malignant,4,dermaamin,True,1,dark,0.9855267,1,0.95739794,1,0.9833372,1
+1899a650833c9dce36fe8d7da87b2755,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.99615884,1,0.9983248,1,0.9991542,1
+13aa2de8804ae601cd45c1c4cac9bc6f,melanoma,malignant,4,atlas_dermatologico,True,1,dark,0.97090864,1,0.9626561,1,0.97764343,1
+f3a39341732b7f64a9006d1e7104ade3,pyogenic granuloma,benign,4,dermaamin,True,0,dark,0.08913246,0,0.24062133,0,0.0574162,0
+fbb730f538bdc211c86150738a4c34b6,prurigo nodularis,benign,5,dermaamin,True,0,dark,0.9734108,1,0.93707275,1,0.9865448,1
+94646305d86635230c4eb1763bb043bc,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.45217127,1,0.7894747,1,0.76553774,1
+afc4bdb0cdefbdb03a1335a89ebe49c6,kaposi sarcoma,malignant,4,atlas_dermatologico,True,1,dark,0.0040899534,0,0.2720236,0,0.08704284,0
+5f1a4d80fdc87563f3cc7174241c3477,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.9660333,1,0.9665601,1,0.939871,1
+89867feafae04841becf921893861722,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.68124706,1,0.8953676,1,0.9969072,1
+572a802d11a61721053e7dee8911cfa6,halo nevus,benign,5,dermaamin,True,0,dark,0.3613215,1,0.3349906,0,0.020842545,0
+6554ab2020d7c6844dd0ddb3afbbfeed,milia,benign,4,dermaamin,True,0,dark,0.0047998456,0,0.00095967425,0,0.021412143,0
+54062cedd5bf0e41f3c95feba2bb0373,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.998041,1,0.9765004,1,0.99979776,1
+8d174b4b3e6f130f7e3d337a7c441b55,mycosis fungoides,malignant,5,atlas_dermatologico,True,1,dark,0.4291546,1,0.11793236,0,0.8628762,1
+ed1896cd7968316c79bad979dde0cb45,naevus comedonicus,benign,4,dermaamin,True,0,dark,0.063652076,0,0.2698544,0,0.00331695,0
+9b950015c022988a79291ec308d2c839,porokeratosis actinic,benign,5,atlas_dermatologico,True,0,dark,0.0093700215,0,0.2329968,0,0.0036898681,0
+f84344a909fc4da13005a5e762a6de05,pyogenic granuloma,benign,5,dermaamin,True,0,dark,0.012775764,0,0.03618688,0,0.87993586,1
+593c544bf75684c898826405ab9b3971,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.80361176,1,0.39467326,0,0.9947456,1
+185942f8efd8a8c00a3b7b42096f458b,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.8421899,1,0.6832013,1,0.90255,1
+f1fa0c1a7632dfa036777befc290cc5f,seborrheic keratosis,benign,6,dermaamin,True,0,dark,0.004751505,0,0.1256312,0,0.45165947,0
+11002a9c39999ab4a7beed083ca113d8,basal cell carcinoma,malignant,4,dermaamin,True,1,dark,0.9863956,1,0.5224839,1,0.9976804,1
+756b24ca24f44a02a098370acdc3ab16,prurigo nodularis,benign,5,atlas_dermatologico,True,0,dark,0.9909333,1,0.87998563,1,0.9547371,1
+976bcb2a807e4e33e44c3c6631d4899b,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.6807643,1,0.6828924,1,0.94513786,1
+af048401c6e99acaba177eef6c43c45c,squamous cell carcinoma,malignant,6,dermaamin,True,1,dark,0.008371078,0,0.010813924,0,0.0056427135,0
+55b0a18bf7d66e453577477afad86967,halo nevus,benign,4,dermaamin,True,0,dark,0.00075597235,0,0.006383501,0,0.03115781,0
+c4019e6a8693ad04c1df4949518aaf2d,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9977697,1,0.99536264,1,0.99991,1
+4e323d9190bf5f2ac5b9e53657c599ee,prurigo nodularis,benign,4,atlas_dermatologico,True,0,dark,0.33292732,1,0.2237504,0,0.41417894,0
+a7432cf3e4faf44ab58bcb093fb6a3bd,pilar cyst,benign,4,dermaamin,True,0,dark,0.032207325,0,0.008731704,0,0.17190902,0
+8ad1a12672261156e2dd3ac462215d76,melanoma,malignant,4,atlas_dermatologico,True,1,dark,0.20068146,1,0.38036373,0,0.23142055,0
+9e41dfef88af0d8e29fddd91da1f4c5a,telangiectases,benign,5,atlas_dermatologico,True,0,dark,0.012193191,0,0.37377346,0,0.7451562,1
+fefef7382f3fdab7506fac1238c8b81c,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.03087004,0,0.10023951,0,0.30523774,0
+7041e0d82e0d554237bd1e6dc886a81f,melanoma,malignant,5,dermaamin,True,1,dark,0.9968346,1,0.999151,1,0.99926656,1
+b689987ba3fa37e45f8c62f349f992a9,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.987939,1,0.997752,1,0.98267555,1
+6607d5ae0731bc91e322cc0e26d4f73d,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.45513517,1,0.6250469,1,0.2396878,0
+4bb9b9c7ffb630e640c49511b856dfbf,halo nevus,benign,6,dermaamin,True,0,dark,0.00013095624,0,0.0004267966,0,0.00015947688,0
+36df9f6b3e37b31fa3a4b7f2cc7e6aec,seborrheic keratosis,benign,4,dermaamin,True,0,dark,0.03661229,0,0.020294832,0,0.0038565102,0
+2cdf5e087ec5a0e6314546804e1a8f0f,becker nevus,benign,4,dermaamin,True,0,dark,0.011090941,0,0.011392258,0,0.01881846,0
+b7ff367d07ee32101f5188a34cc142ab,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.9483443,1,0.92998457,1,0.9567813,1
+a37ed02cd54e4b530341f7587d4e444a,melanoma,malignant,5,atlas_dermatologico,True,1,dark,0.097923875,0,0.3999373,0,0.4158012,0
+0ea04f0f86df742d1ab4850a61c888ba,basal cell carcinoma,malignant,4,dermaamin,True,1,dark,0.96958065,1,0.90277076,1,0.982452,1
+50bb16c1bfa029e80a55ce64149f3338,mycosis fungoides,malignant,5,atlas_dermatologico,True,1,dark,0.13520876,0,0.42664853,0,0.70469356,1
+ca33407ab1e504ec6249e22d0436490a,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.93662685,1,0.99561113,1,0.9943039,1
+16a5c5392fe5fca2c961284143d59b57,prurigo nodularis,benign,4,dermaamin,True,0,dark,0.24704172,1,0.14876583,0,0.5012258,0
+5d07648c809dcaca09feef5c856ed3ed,basal cell carcinoma,malignant,4,dermaamin,True,1,dark,0.996675,1,0.96309507,1,0.58419526,1
+ba66252431145c65a4500c85541efa07,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.95627165,1,0.99237764,1,0.9997408,1
+11192bb0867db84d2a2ab4a8cf99a230,kaposi sarcoma,malignant,4,atlas_dermatologico,True,1,dark,0.7389554,1,0.07676132,0,0.15331697,0
+de6e77794b9d6b4633d45a6454e66cb2,squamous cell carcinoma,malignant,6,dermaamin,True,1,dark,0.6806364,1,0.894353,1,0.95538175,1
+7d4182584c503100338e00b7b46bcc4b,melanoma,malignant,5,dermaamin,True,1,dark,0.0060149254,0,0.116211176,0,0.0048680273,0
+39caa210f24486000791251976b55f08,basal cell carcinoma,malignant,5,dermaamin,True,1,dark,0.21131635,1,0.5174079,1,0.3834011,0
+4232bfc4519a01247ebebb87f74fbde1,mycosis fungoides,malignant,6,atlas_dermatologico,True,1,dark,0.016356682,0,0.56256354,1,0.62220806,1
+98c8c173707c296687a67fade1e0cc5b,basal cell carcinoma,malignant,4,dermaamin,True,1,dark,0.5957514,1,0.14424548,0,0.28268746,0
+f996199e614a87b407e098365bf6bafd,halo nevus,benign,4,dermaamin,True,0,dark,0.44214788,1,0.21564695,0,0.46640036,0
+532504148c464e82a7bd970a0e2ac371,pilar cyst,benign,4,atlas_dermatologico,True,0,dark,0.79147035,1,0.06500785,0,0.34910545,0
+7e22a35412a75264ac650b0a57f2c680,pilar cyst,benign,4,atlas_dermatologico,True,0,dark,0.9787458,1,0.3403925,0,0.9225974,1
+07de514b4f31faf6c2130d08935d7fcf,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.88607895,1,0.29014823,0,0.9070529,1
+112f7f7bdf1e8c6cbf0724ea2a7db5ad,prurigo nodularis,benign,4,dermaamin,True,0,dark,0.00085541955,0,0.00047619213,0,0.00025161298,0
+3a99a5259471f5fee1d4db0d2067b413,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.7879572,1,0.42132223,0,0.9832281,1
+f1b8c67eaa33834ea89a104d3c7f8490,pilar cyst,benign,5,dermaamin,True,0,dark,0.05260126,0,0.0033462336,0,0.011142237,0
+3f17fbcb288f27b9d3002367725396d1,nevus sebaceous of jadassohn,benign,6,dermaamin,True,0,dark,0.3850937,1,0.81549764,1,0.89144367,1
+2bceb0364ef64fe3ef5236db2cfbe02a,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.17265119,0,0.9814493,1,0.5941007,1
+b299cae1b4fb644ce92863671001b077,nevus sebaceous of jadassohn,benign,5,dermaamin,True,0,dark,0.0016662572,0,0.015541263,0,0.00035839734,0
+4abcc083990e6408c7936f204a913a81,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.8524504,1,0.34622836,0,0.96547747,1
+9dd0c1d46a417fa57f686091e213920e,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.1008117,0,0.31385213,0,0.62903965,1
+99c09906cd9631d6ff648f680ce3c7a2,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.81582725,1,0.9542224,1,0.9992781,1
+23298fb4037f3307f5a65b9e65d201a5,congenital nevus,benign,6,dermaamin,True,0,dark,0.059284188,0,0.25287268,0,0.56707895,0
+d9480e888a1caa8f33fb117b24424eeb,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.015100196,0,0.0032437935,0,0.1063128,0
+6b6705ed6b9483de34a5293136ece4d7,kaposi sarcoma,malignant,6,dermaamin,True,1,dark,0.97846884,1,0.92636156,1,0.77570003,1
+bd64e4906674b26d4d5e58e36a39a861,kaposi sarcoma,malignant,4,atlas_dermatologico,True,1,dark,0.9081561,1,0.9906873,1,0.9867172,1
+545f0e8a6125523973e200172976448a,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.66683984,1,0.8951028,1,0.99329877,1
+5832419baf0cbfefcac35578a40fa5a5,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.88970524,1,0.65927154,1,0.9973423,1
+7230f78df0d54eb04c5ccd5443c799ec,lymphangioma,benign,5,dermaamin,True,0,dark,0.20545341,1,0.22762011,0,0.11579259,0
+00f1b7bb9581e91250a2bb224c3321b8,melanoma,malignant,4,dermaamin,True,1,dark,0.8750331,1,0.8267357,1,0.9951586,1
+02f11821915d67f20fb15a8e8b96c1d3,superficial spreading melanoma ssm,malignant,6,dermaamin,True,1,dark,0.9922782,1,0.99262005,1,0.99074954,1
+f2eda43c2fa0e4d269fe8cc4baf1e7d6,halo nevus,benign,5,dermaamin,True,0,dark,7.756266e-05,0,0.0028363278,0,0.00016028792,0
+bbfdf1fe7e2faf6d7ccc9a50bfd5a40f,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.86075515,1,0.9652707,1,0.9745199,1
+e22fa7d3d665b0aae167876a5df06fdf,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.9929276,1,0.99180764,1,0.9352523,1
+715d1895050fa257c1d760738fd00abf,milia,benign,5,dermaamin,True,0,dark,0.022961747,0,0.009241706,0,0.008149189,0
+d6fc0056182f22e51d727af0524ad8df,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.0039374395,0,0.002049096,0,0.006733847,0
+961154706f5938c81e64757ae78fa2d5,dermatofibroma,benign,4,dermaamin,True,0,dark,0.08219731,0,0.035917558,0,0.92388266,1
+0278e81848371969d7ac14bb0d60bcec,disseminated actinic porokeratosis,benign,6,dermaamin,True,0,dark,0.005796324,0,0.0026089177,0,0.006328922,0
+562b67a1f3c45d79d1ac3bebbbbbbd5b,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.1694379,0,0.82790905,1,0.8348698,1
+82375585ff47e3738a54447e43b613f2,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9188569,1,0.9923373,1,0.99365354,1
+9c4c7935f340d818e082fdc534c62528,naevus comedonicus,benign,5,dermaamin,True,0,dark,0.60010207,1,0.75820947,1,0.97219086,1
+06aa37c1fb2ae9dadf126143b98a1640,melanoma,malignant,5,atlas_dermatologico,True,1,dark,0.83368456,1,0.9668852,1,0.9921421,1
+1ef72998789229d4659d564ba15e7432,melanoma,malignant,5,dermaamin,True,1,dark,0.4056314,1,0.21141663,0,0.63532174,1
+1dd2cf4a2adee4232cbd3ebd285207c1,becker nevus,benign,4,dermaamin,True,0,dark,0.0006690214,0,8.862491e-05,0,0.020195635,0
+3a1577a82589d62ee3eb845e9c318ca8,pilar cyst,benign,4,atlas_dermatologico,True,0,dark,0.9609885,1,0.12285609,0,0.5805238,1
+14d0d57b5430a9923c415e5148ee7ba1,lymphangioma,benign,4,dermaamin,True,0,dark,0.0025648433,0,0.0009347141,0,0.005417583,0
+bef06bdd8c19ecbcc0d6c5598878ffae,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.12967227,0,0.011137316,0,0.3212944,0
+36c7bbdced601b5d9fb1cc7cdc0df7e3,squamous cell carcinoma,malignant,6,dermaamin,True,1,dark,0.9879445,1,0.41727626,0,0.8199805,1
+9debbcbf24db1cf6c8061531f74dbb0e,epidermal nevus,benign,4,dermaamin,True,0,dark,0.0068063266,0,0.011206078,0,0.015746145,0
+06c7baa22fc3647a98fc8fe2e2985a77,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.3538146,1,0.4042462,0,0.8437337,1
+f82901e6d4526944361837926896ee09,prurigo nodularis,benign,5,dermaamin,True,0,dark,0.0042023296,0,0.008758875,0,0.45203155,0
+720aa2c6680e77a8ba33413acdfd8684,lymphangioma,benign,5,dermaamin,True,0,dark,0.005033352,0,0.00037201602,0,0.003543662,0
+ac3d360b3bf2d9b5b31dd8d60851c9f7,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.96694416,1,0.9920317,1,0.94876724,1
+548ec840d0d93a2e469cd33f6127cd6d,prurigo nodularis,benign,5,atlas_dermatologico,True,0,dark,0.003280902,0,0.007088789,0,0.04444765,0
+8a8b8680d7a72d848d080961923d8083,naevus comedonicus,benign,5,dermaamin,True,0,dark,0.12651215,0,0.038555667,0,0.062580705,0
+5135dffa4beff7723c875860c0c2d3da,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.08800953,0,0.00071422744,0,0.34761393,0
+2b703d98eb26cef83288706714897fee,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.002769547,0,0.0029084699,0,0.049408928,0
+ac82b001c4a7158056790b014728b5e9,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.05413247,0,0.11424335,0,0.7682483,1
+8af423ef118d0cf0f10096dd9e31783f,prurigo nodularis,benign,5,dermaamin,True,0,dark,0.057137024,0,0.006389632,0,0.015878143,0
+1e6e260a613545a360b0ad5dc3ed7c70,epidermal nevus,benign,4,dermaamin,True,0,dark,0.0002145792,0,0.0011418631,0,0.04723531,0
+688ac2ba9aff76f589c14be2813f9d5f,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.49272665,1,0.26386133,0,0.9161793,1
+e3c75365688405c937c460e674b37a7b,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.16914047,0,0.159113,0,0.90970016,1
+933d0bec414ae48099d9b072e0357900,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.035222802,0,0.96724766,1,0.95026404,1
+77542950a7b476c885fee02e0902019b,telangiectases,benign,4,dermaamin,True,0,dark,0.037558366,0,0.06821009,0,0.014919834,0
+f0337540e6a56b4ac37469d1ab1183e9,mucous cyst,benign,4,dermaamin,True,0,dark,0.20715003,1,0.04312459,0,0.102827236,0
+11443defefe1ad449879843cfed98c90,prurigo nodularis,benign,4,dermaamin,True,0,dark,0.004814966,0,0.0006350895,0,0.068338215,0
+3fb2b0295e4378c9fda9bdab2d9d1b01,naevus comedonicus,benign,5,atlas_dermatologico,True,0,dark,0.014783331,0,0.025507592,0,0.09286235,0
+8a7e4ecd73f138d982cf8999b3a0a6d6,port wine stain,benign,5,dermaamin,True,0,dark,0.016013317,0,0.037819117,0,0.03153746,0
+be8b6845068f1070f3052fb2e54cc48a,pyogenic granuloma,benign,5,dermaamin,True,0,dark,0.95261556,1,0.97728693,1,0.9362877,1
+dab1abcb214f3e1cf7b509fa75972eb7,mycosis fungoides,malignant,4,dermaamin,True,1,dark,0.8392459,1,0.9082222,1,0.8352391,1
+c53053b76057de5df9e5e0e6784baa88,kaposi sarcoma,malignant,4,dermaamin,True,1,dark,0.98377407,1,0.9271206,1,0.9564703,1
+617f9ddb778028f305520a92ac052c68,melanoma,malignant,6,dermaamin,True,1,dark,0.677714,1,0.8847877,1,0.27847752,0
+52514f7abd18bb524279c10943916512,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9513835,1,0.99010485,1,0.99970835,1
+c465d8b7a4273c618cea01568be5299a,squamous cell carcinoma,malignant,6,dermaamin,True,1,dark,0.37352127,1,0.3742099,0,0.692074,1
+26769725ccdc21e8a6363910cacf61db,mucous cyst,benign,5,dermaamin,True,0,dark,0.09282248,0,0.5026218,1,0.9350907,1
+55988379a2123b293d249070de266a08,squamous cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.76330703,1,0.84958905,1,0.99283034,1
+142010938ae529cd6d394a803c7d135d,squamous cell carcinoma,malignant,6,atlas_dermatologico,True,1,dark,0.07339841,0,0.8795599,1,0.46869162,0
+64758634e47d4583b6b2c2e46469fee5,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.8034555,1,0.20428705,0,0.86287665,1
+e815861f140e305baf441814e6dbda48,malignant melanoma,malignant,6,dermaamin,True,1,dark,0.9862614,1,0.9750752,1,0.98683804,1
+915d7fa381560d5b77f1e37cd1c37206,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.53745306,1,0.88007987,1,0.9387294,1
+6605d70969437eee21f8d1bdf2b710c4,kaposi sarcoma,malignant,5,dermaamin,True,1,dark,0.91662514,1,0.8701045,1,0.33681446,0
+93b03f4227a3418b92326eed8cc83e45,pilar cyst,benign,4,dermaamin,True,0,dark,0.028594771,0,0.0024313962,0,0.09796431,0
+e19700bdfef1034b79b79f1146d38bca,seborrheic keratosis,benign,5,dermaamin,True,0,dark,0.7364758,1,0.46550497,0,0.3911826,0
+1e6506ff6a31d4763e689edd96d2cc5b,halo nevus,benign,4,dermaamin,True,0,dark,0.6567416,1,0.29974672,0,0.23332345,0
+5c403fe1da054bdd574a35472928b3bb,mycosis fungoides,malignant,5,dermaamin,True,1,dark,0.4053992,1,0.8047945,1,0.87418395,1
+875d767d2fa63aa3f740d7d19f21e32a,basal cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.4491862,1,0.649428,1,0.8151646,1
+354d48d77af6c34074d60405e9355aab,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.77990454,1,0.98782176,1,0.9883189,1
+8cb3945cf58f8e5540208408a50b5827,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9984547,1,0.9868753,1,0.98523223,1
+9a049a3ca3f96ae3356d30d1486f7bef,halo nevus,benign,5,dermaamin,True,0,dark,0.328106,1,0.017993253,0,0.20000504,0
+9670452bf052f8df369f9f7b541be934,lymphangioma,benign,4,dermaamin,True,0,dark,0.6972767,1,0.42652887,0,0.585164,1
+72df197c4d2328ff1191aaace64ea8e7,porokeratosis actinic,benign,5,atlas_dermatologico,True,0,dark,0.008126461,0,0.0014665275,0,0.18497363,0
+0a94f46a7263ca3073e55f337b279af4,mycosis fungoides,malignant,4,dermaamin,True,1,dark,0.51971847,1,0.11839007,0,0.7880746,1
+e818a551b15bc2d4d506df50e2ec65fd,pilar cyst,benign,4,dermaamin,True,0,dark,0.019616589,0,0.3018493,0,0.055141892,0
+0393b043e435e566657cf7d61879026c,melanoma,malignant,5,atlas_dermatologico,True,1,dark,0.2022753,1,0.027494613,0,0.3947163,0
+1cf28107bbd82eebc64c7c395d711c2b,lentigo maligna,malignant,4,dermaamin,True,1,dark,0.9442964,1,0.8744567,1,0.9934301,1
+2003dff782042df5d9d3eca6bf3f6acb,becker nevus,benign,5,dermaamin,True,0,dark,0.66475564,1,0.6108616,1,0.393116,0
+9ca9d8e0946f6d8598daad6770b5581f,basal cell carcinoma,malignant,5,dermaamin,True,1,dark,0.8648853,1,0.6770915,1,0.4797765,0
+6b174a5db8261270d5620a19f78898c8,basal cell carcinoma,malignant,6,atlas_dermatologico,True,1,dark,0.40031946,1,0.10348606,0,0.9279523,1
+8ba5d48405d01accc3a218693a049ae9,mycosis fungoides,malignant,4,atlas_dermatologico,True,1,dark,0.07333158,0,0.054890733,0,0.047524262,0
+435c6dd57e00851f452bbcb24b43f7dc,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.906666,1,0.79998827,1,0.9647087,1
+184d4c82d2d715ccc299db11357ea24c,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.96978563,1,0.9983365,1,0.9949267,1
+e36a4c4eec75df99bd208175e4279e50,squamous cell carcinoma,malignant,5,dermaamin,True,1,dark,0.2895871,1,0.5851018,1,0.19830328,0
+691e993248f5ba98fc7be6bede8dc9ac,epidermal nevus,benign,6,dermaamin,True,0,dark,0.0048422217,0,0.053245787,0,0.03783307,0
+700be0e05d30d1b16be5bf971bba3411,squamous cell carcinoma,malignant,5,dermaamin,True,1,dark,0.256833,1,0.3314583,0,0.5872458,1
+30967c04d61caf234f5150895d965416,prurigo nodularis,benign,5,dermaamin,True,0,dark,0.96616817,1,0.54377353,1,0.8434264,1
+d4e6307697e22eed8376fb2e2c54ab1f,halo nevus,benign,5,dermaamin,True,0,dark,0.0022839447,0,0.0007227345,0,0.024946969,0
+52febf5b7413bb8b3210667f2356f4a0,telangiectases,benign,4,atlas_dermatologico,True,0,dark,0.29253027,1,0.30127442,0,0.26122987,0
+99e361c5820619ab35c68cac47b41ea5,porokeratosis of mibelli,benign,4,atlas_dermatologico,True,0,dark,0.5522538,1,0.5345436,1,0.4599987,0
+af7a076b9992ff39499951a9479c78d5,milia,benign,4,dermaamin,True,0,dark,0.669149,1,0.1825676,0,0.6207952,1
+d15ea5efb526bdce8bde8b385f76905a,mycosis fungoides,malignant,4,atlas_dermatologico,True,1,dark,0.00598162,0,0.17159198,0,0.102714285,0
+80ce74b194cdbef3f44ffff179c1f912,actinic keratosis,malignant,4,dermaamin,True,1,dark,0.8992869,1,0.871647,1,0.5858814,1
+70b99a1005a08821fd9b9c48d7e8e698,basal cell carcinoma,malignant,5,dermaamin,True,1,dark,0.112851106,0,0.1625118,0,0.2098427,0
+104f094844042867d1f83accc940645c,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.017538397,0,0.17606926,0,0.43158406,0
+8d6e33cb7a597c0cfd8655b5f460b388,syringoma,benign,4,dermaamin,True,0,dark,0.00035209843,0,0.0014370873,0,0.0052186106,0
+88c8c110ade2657fbe1c840dd2494511,superficial spreading melanoma ssm,malignant,5,dermaamin,True,1,dark,0.062321845,0,0.26923704,0,0.3368954,0
+40c567216c3762b0d364abb3f718e9b9,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.559956,1,0.24714059,0,0.041530248,0
+97ae91111b8028ee3ce13d6d2bbe2fc5,actinic keratosis,malignant,5,dermaamin,True,1,dark,0.032141127,0,0.053353164,0,0.075435996,0
+08884980f7d22aa925644154eb0c2bba,mucous cyst,benign,6,dermaamin,True,0,dark,0.5479432,1,0.8060459,1,0.85365915,1
+f6095846440acca969ac59cc7fc70f63,lymphangioma,benign,5,dermaamin,True,0,dark,0.96516687,1,0.96455485,1,0.98502964,1
+2742e7737c5151ba99b4b45a4a673cb8,milia,benign,4,dermaamin,True,0,dark,0.0001267484,0,0.0010014814,0,0.0014408592,0
+8f5ed7a6b36ec4af8b84635c0d5291ec,milia,benign,4,dermaamin,True,0,dark,0.033902146,0,0.0015657337,0,0.018665954,0
+3b24865e842419e4efc3fb909c633077,melanoma,malignant,6,atlas_dermatologico,True,1,dark,0.17137218,0,0.50427485,1,0.31356335,0
+db23f9569e48847986a56b9f015cab17,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.01007026,0,0.020049827,0,0.020728284,0
+e598f0548d155a35596d25296ceb18aa,pilar cyst,benign,5,atlas_dermatologico,True,0,dark,0.001180346,0,0.00041011776,0,0.02301811,0
+7c0184023662d59d7a6711abd46cab9e,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.992427,1,0.8709516,1,0.94219404,1
+73153de151483785856796f6e9577c3d,pyogenic granuloma,benign,4,dermaamin,True,0,dark,0.041209918,0,0.029670741,0,0.81187236,1
+a1d96dfd1897917119021000c1f9a5af,basal cell carcinoma,malignant,6,atlas_dermatologico,True,1,dark,0.7495522,1,0.7363249,1,0.9913829,1
+e7b64e348cdf955f7910cbd044ddaf31,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.13838114,0,0.12919866,0,0.050443538,0
+038072ab255ee58d9e2d0fd10be20648,squamous cell carcinoma,malignant,5,atlas_dermatologico,True,1,dark,0.835508,1,0.90042,1,0.9599829,1
+2a40e05f47c6754d9f2ba7707d8f5cde,basal cell carcinoma,malignant,4,atlas_dermatologico,True,1,dark,0.9983772,1,0.9998981,1,0.9999896,1
+e17722252027aefdf87b79472efdfc4a,halo nevus,benign,5,dermaamin,True,0,dark,0.0029786925,0,0.024262976,0,0.18042983,0
+f63c03528b28521611282af085060357,lymphangioma,benign,5,dermaamin,True,0,dark,0.42506346,1,0.08461655,0,0.73881054,1
+fb3bf1757f6bd6d57eeec70ca910e8e7,naevus comedonicus,benign,5,atlas_dermatologico,True,0,dark,0.0004645107,0,0.00092073024,0,0.032552075,0
+c1f2f9f043578ac48b0005c61dafeb2a,mucous cyst,benign,4,dermaamin,True,0,dark,0.8916563,1,0.85581267,1,0.41594586,0
+d5ecee92dd62521055328614523535ac,porokeratosis actinic,benign,4,atlas_dermatologico,True,0,dark,0.06761809,0,0.0036543715,0,0.02540603,0
+1f9fe1370af69d7a3b059a99988ea84b,lymphangioma,benign,5,dermaamin,True,0,dark,0.2321832,1,0.17519519,0,0.52128285,0
+23f8b15973a621ced1807768301eabaf,squamous cell carcinoma,malignant,4,dermaamin,True,1,dark,0.3071727,1,0.23431075,0,0.03304671,0
+03dfffcd30588c3b0ca23479c51bebc7,kaposi sarcoma,malignant,5,dermaamin,True,1,dark,0.47988656,1,0.03696533,0,0.38856447,0
+ba3b05057183a7678520ecdebdd4f0fc,lymphangioma,benign,4,dermaamin,True,0,dark,0.22148432,1,0.43009186,0,0.22389281,0

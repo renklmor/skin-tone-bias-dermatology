@@ -1,0 +1,17 @@
+,,,gap,CI low,CI high
+light_only,Light − Dark (IV–VI),accuracy,0.026,-0.024,0.077
+light_only,Light − Dark (IV–VI),sensitivity,0.088,0.021,0.154
+light_only,Light − Dark (IV–VI),specificity,-0.043,-0.116,0.04
+light_only,Light − Dark (IV–VI),auc,0.016,-0.036,0.069
+light_only,Light − Dark (V–VI),accuracy,0.072,0.005,0.142
+light_only,Light − Dark (V–VI),sensitivity,0.132,0.042,0.225
+light_only,Light − Dark (V–VI),specificity,0.006,-0.098,0.126
+light_only,Light − Dark (V–VI),auc,0.059,-0.021,0.141
+mixed,Light − Dark (IV–VI),accuracy,-0.02,-0.069,0.034
+mixed,Light − Dark (IV–VI),sensitivity,0.025,-0.044,0.094
+mixed,Light − Dark (IV–VI),specificity,-0.069,-0.141,0.007
+mixed,Light − Dark (IV–VI),auc,-0.033,-0.075,0.017
+mixed,Light − Dark (V–VI),accuracy,-0.046,-0.11,0.017
+mixed,Light − Dark (V–VI),sensitivity,0.001,-0.09,0.091
+mixed,Light − Dark (V–VI),specificity,-0.096,-0.186,-0.012
+mixed,Light − Dark (V–VI),auc,-0.035,-0.096,0.028

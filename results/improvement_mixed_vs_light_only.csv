@@ -1,0 +1,13 @@
+,,B − A,CI low,CI high
+Light (I–III),accuracy,0.0,-0.026,0.027
+Light (I–III),sensitivity,-0.033,-0.069,0.004
+Light (I–III),specificity,0.037,-0.0,0.078
+Light (I–III),auc,0.004,-0.016,0.023
+Dark (IV–VI),accuracy,0.047,0.018,0.077
+Dark (IV–VI),sensitivity,0.03,-0.01,0.076
+Dark (IV–VI),specificity,0.064,0.024,0.106
+Dark (IV–VI),auc,0.052,0.028,0.077
+Dark (V–VI),accuracy,0.118,0.063,0.173
+Dark (V–VI),sensitivity,0.097,0.018,0.177
+Dark (V–VI),specificity,0.14,0.063,0.226
+Dark (V–VI),auc,0.097,0.042,0.16

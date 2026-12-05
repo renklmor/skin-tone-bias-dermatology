@@ -1,0 +1,5 @@
+.venv/
+data/
+results/models/
+results_run.log
+.ipynb_checkpoints/
