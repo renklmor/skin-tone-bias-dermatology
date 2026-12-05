@@ -94,12 +94,12 @@ s += [P('1  Einleitung', h1),
         'Convolutional Neural Networks (CNNs) erreichen bei der Klassifikation von Hautläsionen in Studien das Niveau von Dermatologinnen und Dermatologen '
         '[Esteva 2017] und werden zunehmend als Entscheidungshilfe und in Konsumenten-Apps eingesetzt. Ein Modell kann aber nur so gut verallgemeinern, '
         'wie seine Trainingsdaten die Patientenpopulation abbilden. Öffentliche dermatologische Datensätze enthalten überwiegend Bilder heller Haut. '
-        'Der Hauttyp ist oft gar nicht dokumentiert, und dunkle Hauttypen sind kaum vertreten [Wen 2022]. Schon 2018 wurde gewarnt, dass KI so bestehende '
+        'Der Hauttyp ist oft gar nicht dokumentiert, und dunkle Hauttypen sind kaum vertreten [Wen 2022]. Adamson und Smith warnten schon 2018, dass KI so bestehende '
         'Ungleichheiten in der Dermatologie verstärken könnte [Adamson &amp; Smith 2018]. Auf dem diversen DDI-Datensatz schnitten etablierte Modelle '
-        'auf den Hauttypen V–VI tatsächlich deutlich schlechter ab [Daneshjou 2022].'),
+        'auf den Hauttypen V–VI dann auch deutlich schlechter ab [Daneshjou 2022].'),
       P(f'Auch im von uns genutzten Datensatz zeigt sich diese Schieflage. Von {N(n_all)} Bildern neoplastischer Läsionen stammen nur '
         f'{n_dark / n_all:.0%} von Hauttyp IV–VI, und nur {n_vi} Bilder ({n_vi / n_all:.1%}) von Hauttyp VI (Abb. 1). '
-        'Wir untersuchen deshalb experimentell, was diese Unterrepräsentation für die Leistung eines CNN konkret bedeutet.'),
+        'Wir messen deshalb in einem Experiment, wie stark diese Unterrepräsentation die Leistung eines CNN senkt.'),
       fig(FIG / '01_dataset_distribution.png', 9.5,
           'Abb. 1: Verteilung der verwendeten Bilder (Fitzpatrick17k-C, benign/malignant) nach Fitzpatrick-Hauttyp. '
           'Grau hinterlegt: Hauttypen, die in Experiment A nicht im Training vorkommen.')]
@@ -119,11 +119,11 @@ s += [P('2  KI-Konzepte', h1),
         'angepasst (Fine-Tuning). Wir passen alle Schichten an, weil sich klinische Fotos deutlich von ImageNet unterscheiden.'),
       P('2.3  Bias und Fairness im Machine Learning', h2),
       P('Ein Modell lernt die Verteilung seiner Trainingsdaten. Ist eine Gruppe unterrepräsentiert (<i>Representation Bias</i>), sieht das Modell zu wenige '
-        'Beispiele, um für sie robuste Merkmale zu lernen. Unterscheidet sich die Testverteilung von der Trainingsverteilung (<i>Distribution Shift</i>), '
+        'Beispiele, um für sie verlässliche Merkmale zu lernen. Unterscheidet sich die Testverteilung von der Trainingsverteilung (<i>Distribution Shift</i>), '
         'sinkt die Leistung. Auf dunkler Haut sehen Läsionen anders aus: Kontraste sind geringer und Rötungen weniger sichtbar. '
         'Zusätzlich entsteht <i>Measurement Bias</i>, wenn Labels wie der Hauttyp selbst ungenau sind. Fairness messen wir gruppenweise. '
         'Gemäss dem Kriterium <i>Equal Opportunity</i> [Hardt 2016] sollte die Richtig-Positiv-Rate, hier die Sensitivität, in allen Gruppen gleich hoch sein. '
-        'Klinisch ist genau das relevant: Eine übersehene Malignität ist der folgenschwerste Fehler. Die AUC misst dagegen schwellenunabhängig, wie gut das '
+        'Für uns ist dieses Kriterium das wichtigste, weil eine übersehene Malignität klinisch der folgenschwerste Fehler ist. Die AUC misst dagegen schwellenunabhängig, wie gut das '
         'Modell maligne über benigne Fälle rangiert. Sensitivität und Spezifität hängen zusätzlich von der gewählten Entscheidungsschwelle ab.')]
 
 s += [P('3  Projektziel', h1),
@@ -166,17 +166,16 @@ s += [KeepTogether([P('5  Resultate', h1), P('Tab. 1: Leistung pro Testgruppe (M
       P(f'<b>F1: Ein Bias ist vorhanden und konzentriert sich auf die dunkelsten Hauttypen.</b> Modell A erreicht auf heller Haut eine Sensitivität von '
         f'{v("light_only", L, "sensitivity")}, auf Typ IV–VI {v("light_only", D, "sensitivity")} und auf Typ V–VI nur {v("light_only", DD, "sensitivity")}. '
         f'Die Sensitivitäts-Lücke beträgt {gap("light_only", "Dark (IV–VI)", "sensitivity")} Prozentpunkte (Pp) für IV–VI und '
-        f'{gap("light_only", "Dark (V–VI)", "sensitivity")} Pp für V–VI. Beide KI schliessen 0 aus. Bei dunkler Haut bleibt also etwa jede dritte '
-        'Malignität unerkannt, bei heller Haut etwa jede sechste. '
+        f'{gap("light_only", "Dark (V–VI)", "sensitivity")} Pp für V–VI. Beide KI schliessen 0 aus. Auf Typ V–VI bleibt damit etwa jede dritte '
+        'Malignität unerkannt, auf heller Haut etwa jede sechste. '
         f'Die AUC sinkt von {v("light_only", L, "auc")} auf {v("light_only", DD, "auc")} (V–VI). Diese Lücke von {gap("light_only", "Dark (V–VI)", "auc")} Pp '
         'ist wegen der kleinen Gruppe nicht signifikant. Abb. 2 zeigt den Verlauf über die einzelnen Hauttypen: '
         f'Typ I–IV liegen ähnlich (AUC 0.85–0.87), danach fällt die Leistung ab, auf {v("light_only", "FST 5", "auc")} für Typ V und {v("light_only", "FST 6", "auc")} für Typ VI.'),
       fig(FIG / '06_metrics_by_fitzpatrick.png', 17,
           'Abb. 2: Experiment A nach Fitzpatrick-Hauttyp (Mittelwert über 3 Seeds, Fehlerbalken = 95 %-Bootstrap-KI). Links der gepunkteten Linie: '
           'Hauttypen im Training, rechts: ungesehene Hauttypen. Typ VI umfasst nur 34 Testbilder.'),
-      P('Auffällig ist, dass die Spezifität auf dunkler Haut nicht sinkt, während die Sensitivität abnimmt. Die Vorhersagen verschieben sich auf dunkler Haut '
-        'also in Richtung «benigne». Die Schwelle, die auf heller Haut gewählt wurde, ist für dunkle Haut zu hoch. Aggregierte Kennzahlen verdecken das: '
-        'Über alle Testbilder hinweg wirkt das Modell solide.')]
+      P('Auf dunkler Haut sinkt die Sensitivität, die Spezifität aber nicht. Die Vorhersagen verschieben sich dort also in Richtung «benigne», und die '
+        'auf heller Haut gewählte Schwelle ist für dunkle Haut zu hoch. Über alle Testbilder zusammen gerechnet fällt das kaum auf.')]
 
 rows2 = [['Vergleich', 'Gruppe', 'Sensitivität', 'Spezifität', 'AUC']]
 for grp, gl in [('Dark (IV–VI)', 'IV–VI'), ('Dark (V–VI)', 'V–VI')]:
@@ -188,9 +187,9 @@ for grp, gl in [(L, 'I–III'), (D, 'IV–VI'), (DD, 'V–VI')]:
 
 s += [P(f'<b>F2: Repräsentation schliesst die Lücke.</b> Ersetzt man 20 % der Trainingsbilder durch Bilder dunkler Haut, steigt die AUC auf Typ V–VI um '
         f'{dif(DD, "auc")} Pp und die Sensitivität um {dif(DD, "sensitivity")} Pp. Beide Verbesserungen sind signifikant. Auf heller Haut ändert sich die AUC '
-        f'kaum ({dif(L, "auc")} Pp). Gemischte Daten kosten die bisher gut versorgte Gruppe also praktisch nichts. In Modell B ist keine Sensitivitäts-Lücke '
+        f'kaum ({dif(L, "auc")} Pp), die gemischten Daten gehen also nicht auf Kosten der hellen Hauttypen. In Modell B ist keine Sensitivitäts-Lücke '
         f'mehr messbar ({gap("mixed", "Dark (V–VI)", "sensitivity")} Pp für V–VI). Die Streuung zwischen den Seeds ist klein (AUC-SD 0.002–0.05), '
-        'die Effekte sind also kein Zufall eines einzelnen Trainingslaufs.'),
+        'die Effekte hängen also nicht an einem einzelnen Trainingslauf.'),
       KeepTogether([P('Tab. 2: Differenzen in Prozentpunkten [95 %-KI]. Ein KI, das 0 nicht enthält, bedeutet einen signifikanten Unterschied (α = 5 %).', cap),
                     table(rows2, [3.0, 1.6, 4.0, 4.0, 4.0])]),
       Spacer(1, 6),
@@ -200,35 +199,34 @@ s += [P(f'<b>F2: Repräsentation schliesst die Lücke.</b> Ersetzt man 20 % der 
 s += [P('6  Ethische und gesellschaftliche Implikationen', h1),
       P('<b>Patientensicherheit und Health Equity.</b> Bei Menschen mit dunkler Haut wird Hautkrebs ohnehin häufiger erst in fortgeschrittenem Stadium erkannt. '
         'Ein System, das gerade bei ihnen mehr Malignome übersieht, verstärkt diese Ungleichheit. Das gilt besonders dort, wo es als Triage-Werkzeug '
-        'entscheidet, wer überhaupt zur Fachperson geschickt wird. Der Schaden ist ungleich verteilt: Falsch-Negative treffen die unterrepräsentierte Gruppe überproportional.'),
+        'entscheidet, wer überhaupt zur Fachperson geschickt wird.'),
       P('<b>Aggregierte Metriken verschleiern Bias.</b> Unser erster Auswertungsschritt fasste IV–VI zusammen und zeigte keine signifikante Lücke. '
         'Erst die feinere Aufteilung machte den Effekt sichtbar. Hersteller und Studien sollten Leistung deshalb verpflichtend pro Untergruppe und mit '
-        'Konfidenzintervallen ausweisen. Ein Gesamtwert wie «AUC 0.85» ist für Fairness-Aussagen wertlos.'),
+        'Konfidenzintervallen ausweisen. Ein Gesamtwert wie «AUC 0.85» sagt nichts darüber, ob einzelne Gruppen schlechter bedient werden.'),
       P('<b>Qualität des Merkmals «Hauttyp».</b> Die Fitzpatrick-Skala wurde für die UV-Empfindlichkeit entwickelt, nicht für die Beschreibung der Hautfarbe '
         '[Fitzpatrick 1988]. In Fitzpatrick17k stammen die Hauttypen zudem aus Crowd-Annotationen. Gruppenzugehörigkeiten sind also selbst verrauscht. '
         'Objektivere Masse wie der Individual Typology Angle oder feinere Skalen sollten ergänzend verwendet werden.'),
       P('<b>Regulatorische Aspekte.</b> KI-basierte Diagnosesoftware ist ein Medizinprodukt (EU-MDR 2017/745, in der Schweiz die MepV unter Aufsicht von Swissmedic). '
         'Unter dem EU AI Act (Verordnung 2024/1689) gilt sie als Hochrisiko-KI-System. Art. 10 verlangt, dass Trainings-, Validierungs- und Testdaten '
-        'relevant und hinreichend repräsentativ sind und auf mögliche Verzerrungen untersucht werden. Unser Experiment A würde diese Anforderung offensichtlich '
+        'relevant und hinreichend repräsentativ sind und auf mögliche Verzerrungen untersucht werden. Unser Experiment A würde diese Anforderung '
         'verfehlen. Die Schweiz übernimmt den AI Act nicht direkt, Schweizer Hersteller, die in die EU liefern, sind aber faktisch daran gebunden.'),
       P('<b>Datenschutz und Datenerhebung.</b> Mehr Diversität erfordert mehr Gesundheitsdaten von bisher unterrepräsentierten Gruppen. Diese Daten müssen mit '
-        'informierter Einwilligung, transparent und unter Beteiligung der betroffenen Gemeinschaften erhoben werden, damit nicht neue Ausbeutung entsteht.')]
+        'informierter Einwilligung und unter Beteiligung der betroffenen Gemeinschaften erhoben werden, sonst wiederholt sich die Ausbeutung, die es in der Medizinforschung schon gab.')]
 
 s += [P('7  Fazit und Ausblick', h1),
       P('Ein nur auf heller Haut trainiertes CNN übersieht auf dunkler Haut signifikant mehr maligne Läsionen. Am stärksten betroffen sind die Hauttypen V–VI '
         '(Sensitivität 0.70 statt 0.83). Mischt man bei gleicher Datenmenge 20 % Bilder dunkler Haut bei, verschwindet die Lücke, ohne dass helle Haut schlechter '
-        'abschneidet. Der Bias ist damit primär ein Datenproblem und durch repräsentative Daten behebbar. Er bleibt aber unsichtbar, solange man nicht gezielt '
-        'pro Untergruppe misst.'),
+        'abschneidet. In unserem Setting ist der Bias also vor allem ein Datenproblem, das sich mit repräsentativen Daten beheben lässt. Sehen kann man ihn '
+        'aber nur, wenn man pro Untergruppe misst.'),
       P('<b>Limitationen und Ausblick.</b> Wir haben einen Daten-Split und eine Architektur untersucht. Typ VI ist mit 34 Testbildern sehr klein. '
         'Bildquelle und Diagnose-Mix unterscheiden sich zwischen den Hauttypen, ein Teil des Effekts kann daher allgemeiner Dataset-Shift sein. '
         'Die dunklen Bilder in Experiment B stammen aus derselben Verteilung wie der Testsatz, was die Verbesserung eher optimistisch macht. '
         'Nächste Schritte wären ein externer Test auf dem DDI-Datensatz [Daneshjou 2022], Grad-CAM-Analysen (worauf schaut das Modell bei dunkler Haut?), '
         'gruppenbewusste Kalibrierung der Schwelle sowie Augmentierungen, die Hauttöne gezielt variieren.'),
-      P('<b>Reflexion.</b> Unser erster Durchlauf mit einem Seed und der Gruppe IV–VI deutete auf «kein signifikanter Bias» hin. Hätten wir dort aufgehört, '
-        'wären wir zum falschen Schluss gekommen. Erst mehrere Seeds und eine feinere Gruppierung haben das Bild geklärt. Daraus nehmen wir mit, dass '
-        'Fairness-Analysen bewusst geplante Untergruppen und Unsicherheitsangaben brauchen. Praktisch haben wir gelernt, wie fragil Reproduzierbarkeit ist: '
-        'Die Original-Bild-URLs sind tot, und unser ursprüngliches ResNet-50 sprengte den Arbeitsspeicher. Beides hat uns gezwungen, die Pipeline '
-        'robuster und einfacher zu machen.')]
+      P('<b>Reflexion.</b> Unser erster Durchlauf mit einem Seed und der Gruppe IV–VI deutete auf «kein signifikanter Bias» hin. Erst mit drei Seeds '
+        'und der separaten Gruppe V–VI wurde die Lücke signifikant. Untergruppen und Unsicherheitsangaben gehören deshalb von Anfang an in die Planung '
+        'einer Fairness-Analyse. Auch die Reproduzierbarkeit war schwieriger als erwartet: Die Original-Bild-URLs funktionieren nicht mehr, und unser '
+        'ursprüngliches ResNet-50 passte nicht in den Arbeitsspeicher. Deshalb laden wir die Bilder jetzt aus einem Mirror und trainieren das kleinere ResNet-18.')]
 
 refs = [
     'Abhishek, K., Jain, A., &amp; Hamarneh, G. (2024). Investigating the quality of DermaMNIST and Fitzpatrick17k dermatological image datasets. arXiv:2401.14497.',
